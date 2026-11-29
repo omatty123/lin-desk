@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-11-29",
+    "items": [
+      {
+        "text": "AES DRAFTS ITS OWN PROCUREMENT LAW — Burkina Faso, Mali and Niger are drafting a common AES public-procurement framework — three sovereign governments standardizing how they buy, outside French-linked tender regimes.",
+        "links": [
+          {
+            "label": "Bénin Web TV — AES: Burkina Faso, Mali, and Niger prepare a common framework for public procurement",
+            "url": "https://beninwebtv.bj/en/aes-burkina-faso-mali-and-niger-prepare-a-common-framework-for-public-procurement/"
+          },
+          {
+            "label": "La Nouvelle Tribune — Mines : le Burkina est un cas rare en Afrique, selon Ibrahim Traoré",
+            "url": "https://lanouvelletribune.info/2026/11/mines-le-burkina-est-un-cas-rare-en-afrique-selon-ibrahim-traore/"
+          }
+        ]
+      },
+      {
+        "text": "TAIPEI VOTES, BEIJING RESTATES THE LINE — DPP gains in Taiwan's local elections; Beijing answers that unification \"cannot be stopped\" — the same position held before the ballots, not a reaction produced by them.",
+        "links": [
+          {
+            "label": "Outlook India — ‘Taiwan Reunification Cannot Be Stopped’: China Issues Warning After Election",
+            "url": "https://www.outlookindia.com/international/china-taiwan-reunification-warning-2026-local-election-results-dpp-kmt-cross-strait-tensions"
+          },
+          {
+            "label": "news.sbs.co.kr — China Says 'Unification Inevitable' After Taiwan DPP Gains; Taiwan Rejects Stance",
+            "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008868689"
+          }
+        ]
+      },
+      {
+        "text": "KYIV OFFERS TO FREEZE THE LINE IT'S LOSING — Zelensky proposes a front-line ceasefire, calling it \"a very big compromise\" — the compromise being Russia keeps what it holds.",
+        "links": [
+          {
+            "label": "Cyprus Inform — Zelensky proposes ceasefire along front line and talks with Russia, calling it a very big compromise",
+            "url": "https://www.kiprinform.com/en/news/zelensky-proposes-ceasefire-along-front-line-and-talks-with-russia-calling-it-a-very-big-compromise/"
+          },
+          {
+            "label": "RBC-Ukraine — Ukraine’s drone campaign at risk as Starshield problems disrupt strikes behind Russian lines",
+            "url": "https://newsukraine.rbc.ua/news/ukraine-s-drone-campaign-at-risk-as-starshield-1795943907.html"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "P15 AES procurement framework — announcement vs. contract award",
+      "P36 Kostiantynivka timeline vs. Zelensky's ceasefire-at-current-line offer",
+      "P2 denuclearization still absent as Kim-China summit speculation builds",
+      "Perkoa refinery 2027 target as Burkina's processing test",
+      "P31 BRICS payment-system linkage, still unconfirmed"
+    ]
+  },
+  {
     "date": "2026-11-28",
     "items": [
       {

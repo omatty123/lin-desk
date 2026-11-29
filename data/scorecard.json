@@ -1,29 +1,33 @@
 {
-  "updated": "2026-11-28",
-  "edition": 149,
+  "updated": "2026-11-29",
+  "edition": 150,
   "board": [
     {
       "name_zh": "多极化",
       "name_en": "Multipolarity",
       "trend": "up",
-      "verdict": "iBRICS Summit convened with 500+ investors and finance ministers as planned — the institution-building case made itself. BRICS CCI business panels and Nigeria's move toward the Belém Declaration via CIPS procurement frameworks are incremental but real administrative accretion, not just communiqué language.",
-      "watching": "Whether iBRICS produces capital commitments, not just attendance; CIPS corridor linkage per Prediction 31",
+      "verdict": "The iBRICS Summit delivered what communiqués can't: 500+ investors and finance ministers in New Delhi, a Declaration covering trade and health cooperation, and parallel dedollarization evidence — Russia-China trade now near-total in rubles/yuan, reported Argentina-China currency arrangement bypassing the dollar entirely.",
+      "watching": "Capital commitments from iBRICS beyond attendance; whether the Argentina deal and CIPS corridor work (Prediction 31) produce an actual interoperable link, not parallel bilateral arrangements",
       "sources": [
+        {
+          "label": "News On AIR — Global leaders praise BRICS Summit under India’s chairmanship",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdWZlLUVFTUN0blNWVDFjbzRJSTFRNm5QU1JpNHFtd19PaEhqZ0V5WGZSRUh5MUdCZ2tPVldTaEpGMk9BUGozckh3STV2SkRXTlFnVWJhTTJMSWlrUDRhdWItdF9CUnFwVE5BaWRCY0N0NG1NQkRHbHczQVFaSkJBaXNHd3dMRldMUzJrejlFTQ?oc=5"
+        },
         {
           "label": "News On AIR — Over 500 investors, finance ministers and business leaders to attend inaugural iBRICS Summit",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkYxYW52SGJSWmxLNmpnaUowbVdFZ3ZTYm9HeEtUQXRPRE1fbkFpMVpkWG5jeV92d1FCQmdSOWdyUV9vbElTcDRyRk16VjVmQUxFa3VKdllzdE11LXFjRFAyNGlXWDJyXzVYYWI0bVZZN0lYUmh6YWhPYm9JT1FYbm1JTDlCdDZRejZMYUZyeW0tbFJjb2N6ZjhWOW5lNHFnQXZxMVloeEtESi1CbXFnaGRPcUZoUlRH?oc=5"
         },
         {
-          "label": "SMEStreet — BRICS CCI Panel Explores Global Growth Opportunities at Bengaluru Tech Summit 2026",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNakNxT1NVbmxFek52bmxTeTdVUDVZeGE0RzkxbmFoTXh0cktHNW92dW5yRmV2ODVRTjFvUDVqd2hGdFQ3S0d4V2V0MTJpRzhzREIxZnNzTXJHUlYtX1VrTnRCVW5OeVBjdkNqMlpvNE8wS1dBOWRTbFltRDlEUXU2OXhFQ1RSeWNfZlNvdENmSVlLSHpPdm1sZWlTU3dFR0NBcGJBa0c1UkhiUFh1akRnUFlDTTB3QmhZUjlqbdIBvAFBVV95cUxNakNxT1NVbmxFek52bmxTeTdVUDVZeGE0RzkxbmFoTXh0cktHNW92dW5yRmV2ODVRTjFvUDVqd2hGdFQ3S0d4V2V0MTJpRzhzREIxZnNzTXJHUlYtX1VrTnRCVW5OeVBjdkNqMlpvNE8wS1dBOWRTbFltRDlEUXU2OXhFQ1RSeWNfZlNvdENmSVlLSHpPdm1sZWlTU3dFR0NBcGJBa0c1UkhiUFh1akRnUFlDTTB3QmhZUjlqbQ?oc=5"
+          "label": "News On AIR — WHO Director General praises New Delhi Declaration adopted during the BRICS Summit 2026",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMmo2Z1VnVFZCVDB0eERpWjIzbmZsckw2aHRlLXFfZFFfNDhuMFR6S0s4X01OczgybjhWaFRoY3pLVnp3Z3hRczh1cTJFcEJGUE1LUHNOT1pVZURyTXF5VkVsMjQ1SlRqcEczc3RybGdFcXVCSUVBemNyNUVJWGE4SkM2WU9NdXhvRF9GcVc2dkxoeGs4RXlSTkx4Zl94RmZ2ckxqa1c1YWE1WjduUWc?oc=5"
         },
         {
-          "label": "News Agency of Nigeria — BPP, CIPS Champion Sustainable Procurement At COP31, Nigeria To Join Belém Declaration",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUmdKUmlWZlVqZU9GczQwdGtFb1ViYVk3NkkzWURDaGluQTNNaEhZb3lBaUM0LUFNbFk5N2NCajRsZWc2bGg5Z0dTSzVtOENSTWhCT01qdzV6ckRRRFRwX3l0ZFQxRDlrb2ZBWlgyVjVsOVV3N092S0lHcFNacHJuc3J1cm9WeURHUW9WU0JzZ2RNNXllSjJwOElqbURSV0VDSjJxZmdVdw?oc=5"
+          "label": "El Cronista — Russia and China have all but stopped using the dollar: nearly 100% of their trade is now settled in rubles and yuan",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcUtLRU1oSEhHalBsNDYwN29HM3Nxd181cXZNRXlxX2hiUXM3b1RMeDNRVTBpMDFWLVdMMmtZMzdONmc1TlBVN0ctd3E0VXptanhoSVFSMXQ0X2RSenFQcWl2UUh2VkVsZnZzWV9Qb1d4SUJmaWE5dHRGdzFCd2NZZ1lDWW5sR0Z4RWlWSnlXN1lOMTNlZXhJLU45Vm9HYzg0T0dqYzJhTnQzZ09Uems1SjJKbXZpWUwyUllVc1pXMGtWOFFQc2ZSLXJqOXlUcjhtdmFHWXpfUURBMmxCeFdPVDY1Vndpdw?oc=5"
         },
         {
-          "label": "Federal Ministry of Information and National Orientation — BPP, CIPS Champion Sustainable Public Procurement At COP31 As Nigeria Moves To Jo",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbV9DVmFkbGNRS24zUFpheUJ3Z1Q5Ni1jVk8zT3FvYlJ0Tkt5cVY5RW0tb1dJNUF5RHhWZEh3d1ZyM2J5dXBfZnNDXzNua043VWdJMWlBamt3a2l3YjVTZm40ZTBCUUpSSnBzcS0wQm5ORzhrbVBCOXU1bkRtVFNMZGNFek1aMk83V3pGMXFYT0pRMGV6cG5MTjRJOXNYMURNV3lEZlFqQmhBVk5Eb2dhNFhlc1pSZVN1Rm5ZMTM3NA?oc=5"
+          "label": "El Cronista — Confirmed | China and Latin America’s largest economy leave the dollar out and agree to trade in their own currencies",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS2dPQ19ydlNpSGlMMHFNSFhpSVFkc3NLMk5SRnVIeE5ud2lueENza1NQZVFSZ1QxMjVwQ0hjSkNlekwzSE81ZGI4NGtHQnd0NGFwXzNFTlRHal84dHJMaUhNX2MyRUxMNUZwcURRWkNuUkdTZGxoQVo0b0dsczB3M2tWV0tuU2tRNkNsSUN0OU91SEEzMlR3Z211VkZyTldUYVBuanVtRTBORDF6ak5yOVpKNmlzZ2I1aXpWbTNkckdmdnlyVXBDV1pyd0VyaC1Yb0tkX3lPT0VsanBuRUJfeVhDdnh2Zw?oc=5"
         }
       ]
     },
@@ -47,17 +51,33 @@
     {
       "name_zh": "朝鲜立场",
       "name_en": "DPRK position",
-      "trend": "steady",
-      "verdict": "Ukrainian outlets (UNITED24, RBC-Ukraine) report Kim froze KN-23 deliveries over a Moscow mediation offer; the same day NK News found Russia's FSB signed a classified-information pact with Pyongyang's intelligence bureau. The documented cooperation outweighs the belligerent-sourced rift claim.",
-      "watching": "Whether any actual KN-23 slowdown shows up in material evidence, not just Kyiv-adjacent wires",
+      "trend": "up",
+      "verdict": "The week undercuts any rift narrative further: reports of an imminent Xi-Kim summit ahead of G20, a Russia-DPRK economic cooperation committee meeting agreeing to boost joint projects, and discussion of direct Moscow-Wonsan flights. This is a regime hedging toward both patrons at once, not drifting from either.",
+      "watching": "Whether the Xi-Kim summit actually convenes in early December and what it produces beyond protocol; confirmation of Moscow-Wonsan flight operations",
       "sources": [
         {
-          "label": "UNITED24 Media — Moscow Offers to Mediate Korean Tensions—Kim Jong Un Responds by Freezing KN-23 Ballistic Missile Deliveries",
-          "url": "https://united24media.com/world/moscow-offers-to-mediate-korean-tensions-kim-jong-un-responds-by-freezing-kn-23-ballistic-missile-deliveries-24728"
+          "label": "Anadolu Ajansı — North Korean leader may visit China for early December summit: Report",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcG9DaXNXSXVQd2E0RVJOQnZzUUZ4RHFRYkNVR0V2aTV3c3cyTFlvOG1BUWRkM01TXzJLVHlGOFVmSjZHb2JBZlJMNHJpX2lpamhhbEhJcWZJc2hMTmpTY0JNN0xKNFRVclNudVZRRHRTdFBiQWhwZEFsYjNkS3pReFk5V0F0MURpbDVxR25FOEw4RkxvM0xZMnRxSTA0OGN4TEF1TVhZSWg4a296TEI0MlRaZVc?oc=5"
         },
         {
-          "label": " — Russia, North Korea signed agreement on protecting classified information",
-          "url": "https://www.nknews.org/2026/11/russia-north-korea-signed-agreement-on-protecting-classified-information/"
+          "label": "The Korea Times — Xi-Kim talks appear imminent; Pyongyang seeks to bolster Beijing ties ahead of G20 summit",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMzlOZWs5Wm0waU9teFNBX3VzNnduOWl4ZmtVZkFvOTVBRHdXU2hpaGg0NzdSeGhFUUhuUjU4S2FfVjJKOTNvZnRDLVlKM0FYZFhSRlNwT0paYy1DejhWb0tVX3F6NUptcU5XcDhoWU5Udl9PcmFncFpoaDlPZnVVRmtCajVOcWZGbWN4SU11NGNYMFhXdm9vLXBLWWs3WF9vdDE1akZGUlUwM2w2bWlxeTdCeE9GRGJNdDRUUUV4aEQ5U0kxY1hxeW9ERG9nOUNOZ3JMZmwtbDhDdWYwdUJTTHVmUjB3QjTSAewBQVVfeXFMT1l6LS1tQ0VjaS1iSXltVlpVQXRSWEl5UnN1MlJLTENHSmRRSlBOVDdrMXRvZEd0VFpzTnRIVGw3Y2lGWHJ2Uml6UUpLMVVJc2kyd29qTmlTVzB4OHYxYkNIQV9Ha282cEV5eGw3WmRNb0MyWWtGcjA5UlkwLTlSTGszbXR2NlplVE5WZk52NG9KbnVIUGJXWnhwNkFCYnpoaTZKbEQtY1NJVzllMV9CeDlHZ1BESmwza3RUVHpuNERhSWpHeGVWMy1nX09HOFM1Ykk0MnNXRnZEMEQxWTBfVkl0NEFHVnNUNzRnNEE?oc=5"
+        },
+        {
+          "label": " — Apparent signs of preparation suggest possible upcoming trip to China by N. Korean leader",
+          "url": "https://en.yna.co.kr/view/AEN20261129001900315"
+        },
+        {
+          "label": "Japan Wire by Kyodo News — N. Korea's Kim may meet with Xi in China in early Dec.: sources",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fenRoSE1TX1lwVFZEQ0lub3FnYWtGUHZvZFhTRzNCMU4zUXR3OHRNaXFhOHk5TDdPZUxFQmw5OUYyZnhJdVhjTGtBX09IN3hZUk9NNnFHcGVhdw?oc=5"
+        },
+        {
+          "label": " — N. Korea, Russia hold economic cooperation meeting, agree to boost joint projects",
+          "url": "https://en.yna.co.kr/view/AEN20261128000500315"
+        },
+        {
+          "label": " — Russia, North Korea reportedly discussing flights between Moscow and Wonsan",
+          "url": "https://www.nknews.org/2026/11/russia-north-korea-reportedly-discussing-flights-between-moscow-and-wonsan/"
         }
       ]
     },
@@ -65,16 +85,32 @@
       "name_zh": "萨赫勒/非盟",
       "name_en": "AES / Sahel",
       "trend": "up",
-      "verdict": "Perkoa zinc mine restarted Nov 27 after a four-year shutdown, with a domestic refinery planned for 2027 — processing, not just extraction. AES states also agreed to interconnect digital and postal networks, moving the union from treaty to infrastructure.",
-      "watching": "Whether the Perkoa refinery timeline holds; Guinea-AES diplomatic trajectory",
+      "verdict": "Traoré presided over the Perkoa restart ceremony himself; a $66M tech/engineering academy opened the same week, and Iran's outgoing ambassador publicly credited Burkina Faso's 'sovereignist policies.' Processing capacity and technical infrastructure are accumulating, not just the mine count. The cost side surfaced too — leaked data putting Russian soldier deaths in Mali above 300.",
+      "watching": "Perkoa refinery timeline through 2027; whether Russian casualty disclosures affect Bamako's or Ouagadougou's posture toward Moscow",
       "sources": [
         {
-          "label": "leFaso.net - L'actualité au Burkina Faso — Mine de Perkoa : Le Burkina Faso relance l’exploitation après quatre années d’interruption",
-          "url": "https://lefaso.net/spip.php?article151096"
+          "label": "Bénin Web TV — Burkina Faso: Perkouan zinc mine restarts, refinery planned for 2027",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVG1PZEd4enNYTHp0czVveGxpWEpCLTl4UzJTdlVfZklJYllUOHJuczFvckhVYkFPSlBfY3ZhR2FmeXpsYXRxeGJ1dDBrNU5DWmRiMGhiLW84MEo2VXZ1QWY1dE5xQ2VYZ3FSdkFqemVRY2t1NXFYMldYWmhxWTlDOE9QSl9CUERRQ3BWNnAzbHAwU0Vhc1Bv?oc=5"
         },
         {
-          "label": "Bénin Web TV — AES: Burkina Faso, Mali and Niger want to interconnect their digital and postal networks",
-          "url": "https://beninwebtv.bj/en/aes-burkina-faso-mali-and-niger-want-to-interconnect-their-digital-and-postal-networks/"
+          "label": "leFaso.net - L'actualité au Burkina Faso — Mine de Perkoa : Le Burkina Faso relance l’exploitation après quatre années d’interruption",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qRmI2ZEtkamFINjBmWEtkbHpTYkwtNkw2aGY5NV90M1lXWTVFTWhuc2t6VEx3blVnX0RFQTNEbXZyNUVqT2FUM0F2N09RQ2YxNU13?oc=5"
+        },
+        {
+          "label": "Aconews — Burkina Faso : Le Capitaine Ibrahim Traoré préside la cérémonie de relance de la mine polymétallique de Perkouan après quatre ans ",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSlFaRHlNcWRUR050aWp0cXNTWjB0SHhvNlNMUWZieHhQcUNGTzhYS083alVQbEVtVDQtNVEtNks3LTZkcVRXb290dTl5bENWYlZZZVRDNVFVaXp6ZVkwQzBGeVdjVjZkQ2EtWUkwSS11MEtXYkhFbUlnQU1MVVVibGpzWnpnWnhUb0pmSThBNG52SW5JSEhOWXpST1lZbG5lUVdXd1dkbVJLeF9udlJtLU1ZQUJpcWxhY2s5d1pFRGpkamJfODh0bU9VUEJCVUNqSFhzMUxOVWE0RjJTZ0NNUl9LeXBSMDRobU9N?oc=5"
+        },
+        {
+          "label": "Firstpost — 'We Are Not Lesser Humans': Ibrahim Traore Launches Tech Academy in Burkina Faso | Firstpost Africa",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdS1nUmp3V3lUWnh0b2tXZEdPelFEc3I2R3daUHlFdXlUR2RxaXlqbVNMLXdwSjgyYVVVZkMta0w0SEdadkVkUkp2Ny1ZTXFibWdRVERoaDhxS1AtZTRFUDdSeDYzV2ZkODExS3YyN2VxVmRCRzQwVm1fOXJzcVZDb0xtOHZJbWs3WjRwNU02YmVrSmJrSHNxRjZhdHA0Ukc5TmRpM21rMVE5V3lKRFRkUmtLZlQ5dnF6cUlBYXROY1hlOUpqemU5dXF1c1NBc0ZvV3VadHBRdTNMOGktRWpiX0FrRGdrcjFiUnAtdDhIVdIB9AFBVV95cUxOc0FLbUE1SEhOb1l1VzdWQ2Nrdno0d2ZPSmhTVmlZNlhsQ2lQWThwMWdIYzdzSFJIQzZ2elRCNVhxcTdCdnpUTC1waDJOYml3UFRGSGplOHBERmw3ZDlqQ0xFSnJKZzlhM2otckpaTG1mcnhkcHdkU0Y2TTdwQlR3dWRxUThrQTVCTFY0YXZvdERpVXlxdmJvWXpaSTRURGpDV2pwQmZweVJPc2dlcXBpZlJmeTAtSzZsVW1xLVl1SUxNTlVkN1VjNE9xUFhTZm9NRXdUQ1VQQjg2ZFhIZGJ3SHFFdG83SUJyRXFQNGtYdk9fT0JL?oc=5"
+        },
+        {
+          "label": "Business Insider Africa — Gold-rich Burkina Faso opens $66 million academy to train its citizens as nuclear and aerospace engineers and redu",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcVhPMzd5cGozMFhSek43REhEd09tTnpScmRUdEc3NEtfbmYybkIzeHBSTDJzMWlVYkI2VlZUeVYwdkRoQU1zUFlEZzBUWGRYVXhYSldZRlhESjladnNkSzdDSUh0YUt1dGQ3bGhZVXpkdmpod0RSYXpFRm9pZ2VLWF9Ed2stczVFWW1XUXU0Y1dyY1M1TklXM3BxM0tDVVl0d0w4OC12cHhtZktxT1VmeEJvelpnS3NrRWc2djFnMXdUOHM5eDNOSmlGWWtzS0dHTlBz?oc=5"
+        },
+        {
+          "label": "The Guardian — More than 300 Russians killed as Moscow props up Mali’s junta, leaked data reveals",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM0Fta1BkcGNCQ3ZRMmRYZ055QmhtMjNuQW83d0hUbWJEOGo3SmloTmdENnZmdFQwS0ptVlRFWGFocS1BNGhSNm1xMGdPdEpSVnA1Z0FjY0YwTkVObnctcS01WXRleXlxZUJNRk1zYU9YNlZRcFZJNm1OcklnczhRbzBfc1ROeFJDSmxhMm9LOUNBeEtEd3p2NVlfamo?oc=5"
         }
       ]
     },
