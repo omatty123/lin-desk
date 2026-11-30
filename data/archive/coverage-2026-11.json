@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-11-30",
+    "items": [
+      {
+        "text": "KIM HEADS TO BEIJING, NOT WASHINGTON — Kim Jong Un will make a state visit to China as early as Monday, at Xi Jinping's invitation, Yonhap reports — timed, pointedly, after Kim rebuffed Trump's overtures.",
+        "links": [
+          {
+            "label": "source — (5th LD) N. Korea's Kim to embark on trip to China, starting Monday at earliest",
+            "url": "https://en.yna.co.kr/view/AEN20261130003756315"
+          },
+          {
+            "label": "PRESS Insider — North Korea’s Kim to visit China at Xi’s invitation",
+            "url": "https://pressinsider.com/news/kim-jong-un-state-visit-china-xi-invitation/"
+          }
+        ]
+      },
+      {
+        "text": "OUAGADOUGOU REOPENS PERKOA, OPENS A NUCLEAR ACADEMY — Burkina Faso's Perkoa zinc mine is back online, expected to generate 270 billion CFA francs in turnover, while Ouagadougou inaugurates an academy training citizens in nuclear and aerospace trades.",
+        "links": [
+          {
+            "label": "Afrimag — Burkina Faso | Industrie minière : Perkouan relancée avec 270 milliards de FCFA de chiffre d’affaires attendus",
+            "url": "https://afrimag.net/burkina-faso-mine-perkouan-relance-270-milliards/"
+          },
+          {
+            "label": "AfrikMag — Le Burkina Faso inaugure une académie pour former ses citoyens aux métiers du nucléaire et de l'aérospatiale",
+            "url": "https://afrikmag.com/le-burkina-faso-inaugure-une-academie-pour-former-ses-citoyens-aux-metiers-du-nucleaire-et-de-laerospatiale/"
+          }
+        ]
+      },
+      {
+        "text": "ZELENSKY OFFERS TO FREEZE THE LINE HE'S LOSING — Zelensky says Kyiv is ready for a ceasefire along the current front, calling it a \"very big compromise\" — an offer made from the losing side of the ledger, not the winning one.",
+        "links": [
+          {
+            "label": "Meduza — Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
+            "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
+          },
+          {
+            "label": "https://dailyasianage.com/ — Kremlin Denies Reported Russian Setbacks on War Front",
+            "url": "https://dailyasianage.com/news/360783/kremlin-denies-reported-russian-setbacks-on-war-front"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "P2 — Xi-Kim summit language on denuclearization, still absent",
+      "P36 — Kostiantynivka timeline vs. Zelensky's freeze-the-line offer",
+      "P15 — Perkoa's 270bn FCFA turnover as the first real absorption test",
+      "P4 — November PMI's second contraction month vs. Q4 fixed-asset investment",
+      "Burkina nuclear/aerospace academy's first cohort as substance over ceremony"
+    ]
+  },
+  {
     "date": "2026-11-29",
     "items": [
       {
