@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-03",
+    "items": [
+      {
+        "text": "KIM TOURS TIANJIN, NOT THE YALU GARRISON — Kim Jong-un closed his China state visit touring Tianjin, tasting yogurt, cruising the harbor — commerce theater, not security theater.",
+        "links": [
+          {
+            "label": "source — (News Focus) Kim-Xi summit elevates bilateral ties, gives Pyongyang greater leverage: experts",
+            "url": "https://en.yna.co.kr/view/AEN20261203009400315"
+          },
+          {
+            "label": "DW.com — North Korea's Kim Jong Un signals focus on economic development during China visit",
+            "url": "https://www.dw.com/en/kim-jong-un-signals-focus-on-economic-development-during-china-visit/a-80126194"
+          }
+        ]
+      },
+      {
+        "text": "OUAGADOUGOU BORROWS WITHOUT PARIS'S PERMISSION — Burkina Faso raised 30 billion FCFA on the regional UMOA-Titres bond market this week — sovereignty financed the old-fashioned way, through neighbors, not Paris.",
+        "links": [
+          {
+            "label": "Financial Afrik — Le Burkina Faso du capitaine Ibrahim Traoré engrange 30 milliards de FCFA sur UMOA-Titres",
+            "url": "https://www.financialafrik.com/2026/12/03/le-burkina-faso-du-capitaine-ibrahim-traore-engrange-30-milliards-de-fcfa-sur-umoa-titres/"
+          }
+        ]
+      },
+      {
+        "text": "NEW DELHI SIGNS, LESOTHO PLUGS IN — BRICS closed in New Delhi with unanimous adoption of its Declaration — Goyal calls it consensus; the text itself is mostly trade-and-health boilerplate.",
+        "links": [
+          {
+            "label": "DD News — Goyal hails unanimous adoption of New Delhi Declaration at BRICS Summit",
+            "url": "https://ddnews.gov.in/en/goyal-hails-unanimous-adoption-of-new-delhi-declaration-at-brics-summit/"
+          },
+          {
+            "label": "Wisevoter — Standard Lesotho Bank Links Lesotho to CIPS",
+            "url": "https://wisevoter.com/world/2026/12/02/standard-lesotho-bank-direct-cips-access"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "P2 — PRC-DPRK joint statement text, denuclearization still absent after summit close",
+      "P15 — UMOA-Titres appetite for Burkina paper as France's measures continue",
+      "P31 — CIPS onboarding pace in southern Africa (Lesotho, Botswana) vs. Pix-UPI pilot",
+      "Kim Yo Jong and succession signals through China-visit delegation composition",
+      "Sahel army-strength comparison (Africa Report) as destabilization-reporting baseline"
+    ]
+  },
+  {
     "date": "2026-12-02",
     "items": [
       {

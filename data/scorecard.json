@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02",
-  "edition": 153,
+  "updated": "2026-12-03",
+  "edition": 154,
   "board": [
     {
       "name_zh": "多极化",
@@ -52,32 +52,16 @@
       "name_zh": "朝鲜立场",
       "name_en": "DPRK position",
       "trend": "up",
-      "verdict": "The week undercuts any rift narrative further: reports of an imminent Xi-Kim summit ahead of G20, a Russia-DPRK economic cooperation committee meeting agreeing to boost joint projects, and discussion of direct Moscow-Wonsan flights. This is a regime hedging toward both patrons at once, not drifting from either.",
-      "watching": "Whether the Xi-Kim summit actually convenes in early December and what it produces beyond protocol; confirmation of Moscow-Wonsan flight operations",
+      "verdict": "Kim's China state visit closed with Yonhap's own experts calling it an elevation of bilateral ties giving Pyongyang 'greater leverage' — and still no denuclearization language from Beijing. The itinerary (Tianjin, economic sites) reads as development diplomacy, not security theater.",
+      "watching": "Whether the elevated-leverage framing produces concrete trade terms; Seoul's record defense budget as the mirror reaction",
       "sources": [
         {
-          "label": "Anadolu Ajansı — North Korean leader may visit China for early December summit: Report",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcG9DaXNXSXVQd2E0RVJOQnZzUUZ4RHFRYkNVR0V2aTV3c3cyTFlvOG1BUWRkM01TXzJLVHlGOFVmSjZHb2JBZlJMNHJpX2lpamhhbEhJcWZJc2hMTmpTY0JNN0xKNFRVclNudVZRRHRTdFBiQWhwZEFsYjNkS3pReFk5V0F0MURpbDVxR25FOEw4RkxvM0xZMnRxSTA0OGN4TEF1TVhZSWg4a296TEI0MlRaZVc?oc=5"
+          "label": " — (News Focus) Kim-Xi summit elevates bilateral ties, gives Pyongyang greater leverage: experts",
+          "url": "https://en.yna.co.kr/view/AEN20261203009400315"
         },
         {
-          "label": "The Korea Times — Xi-Kim talks appear imminent; Pyongyang seeks to bolster Beijing ties ahead of G20 summit",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMzlOZWs5Wm0waU9teFNBX3VzNnduOWl4ZmtVZkFvOTVBRHdXU2hpaGg0NzdSeGhFUUhuUjU4S2FfVjJKOTNvZnRDLVlKM0FYZFhSRlNwT0paYy1DejhWb0tVX3F6NUptcU5XcDhoWU5Udl9PcmFncFpoaDlPZnVVRmtCajVOcWZGbWN4SU11NGNYMFhXdm9vLXBLWWs3WF9vdDE1akZGUlUwM2w2bWlxeTdCeE9GRGJNdDRUUUV4aEQ5U0kxY1hxeW9ERG9nOUNOZ3JMZmwtbDhDdWYwdUJTTHVmUjB3QjTSAewBQVVfeXFMT1l6LS1tQ0VjaS1iSXltVlpVQXRSWEl5UnN1MlJLTENHSmRRSlBOVDdrMXRvZEd0VFpzTnRIVGw3Y2lGWHJ2Uml6UUpLMVVJc2kyd29qTmlTVzB4OHYxYkNIQV9Ha282cEV5eGw3WmRNb0MyWWtGcjA5UlkwLTlSTGszbXR2NlplVE5WZk52NG9KbnVIUGJXWnhwNkFCYnpoaTZKbEQtY1NJVzllMV9CeDlHZ1BESmwza3RUVHpuNERhSWpHeGVWMy1nX09HOFM1Ykk0MnNXRnZEMEQxWTBfVkl0NEFHVnNUNzRnNEE?oc=5"
-        },
-        {
-          "label": " — Apparent signs of preparation suggest possible upcoming trip to China by N. Korean leader",
-          "url": "https://en.yna.co.kr/view/AEN20261129001900315"
-        },
-        {
-          "label": "Japan Wire by Kyodo News — N. Korea's Kim may meet with Xi in China in early Dec.: sources",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fenRoSE1TX1lwVFZEQ0lub3FnYWtGUHZvZFhTRzNCMU4zUXR3OHRNaXFhOHk5TDdPZUxFQmw5OUYyZnhJdVhjTGtBX09IN3hZUk9NNnFHcGVhdw?oc=5"
-        },
-        {
-          "label": " — N. Korea, Russia hold economic cooperation meeting, agree to boost joint projects",
-          "url": "https://en.yna.co.kr/view/AEN20261128000500315"
-        },
-        {
-          "label": " — Russia, North Korea reportedly discussing flights between Moscow and Wonsan",
-          "url": "https://www.nknews.org/2026/11/russia-north-korea-reportedly-discussing-flights-between-moscow-and-wonsan/"
+          "label": " — (3rd LD) N. Korea's Kim wraps up state visit to China: Beijing",
+          "url": "https://en.yna.co.kr/view/AEN20261203000353315"
         }
       ]
     },
