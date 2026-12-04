@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-04",
+    "items": [
+      {
+        "text": "OUAGADOUGOU QUITS THE TRANSPARENCY CARTEL — Burkina Faso has withdrawn from the Extractive Industries Transparency Initiative, replacing it with a domestic body, SPTSE, to audit mining revenue itself.",
+        "links": [
+          {
+            "label": "Financial Afrik — Mining: Burkina Faso Withdraws from the EITI Amid Divergences",
+            "url": "https://www.financialafrik.com/en/2026/12/03/mining-burkina-faso-withdraws-from-the-eiti-amid-divergences/"
+          },
+          {
+            "label": "Bénin Web TV — Burkina Faso : un nouvel organe pour surveiller les revenus miniers",
+            "url": "https://beninwebtv.bj/burkina-faso-transparence-revenus-miniers-sptse/"
+          }
+        ]
+      },
+      {
+        "text": "PYONGYANG'S HULL, SEOUL'S WALLET — Seoul's Defense Intelligence Agency says North Korea's first nuclear-powered submarine hull has entered its final construction stage — the same week Seoul's Unification Ministry tripled 2027 funding for inter-Korean infrastructure projects and cut human-rights spending.",
+        "links": [
+          {
+            "label": "source — Construction on North Korean nuclear submarine’s hull in ‘final stage’: Seoul",
+            "url": "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/"
+          },
+          {
+            "label": "source — Seoul triples budget for inter-Korean projects, slashes funds for human rights",
+            "url": "https://www.nknews.org/2026/12/seoul-triples-budget-for-inter-korean-projects-slashes-funds-for-human-rights/"
+          }
+        ]
+      },
+      {
+        "text": "NEW DELHI COUNTS INVESTORS, NOT COMMUNIQUÉ LINES — The inaugural iBRICS Summit drew over 500 investors and finance ministers to New Delhi under India's chairship, while Standard Lesotho Bank gained direct CIPS access and the University of Botswana opened a CIPS study centre the same week.",
+        "links": [
+          {
+            "label": "News On AIR — Over 500 investors, finance ministers and business leaders to attend inaugural iBRICS Summit",
+            "url": "https://newsonair.gov.in/over-500-investors-finance-ministers-and-business-leaders-to-attend-inaugural-ibrics-summit/"
+          },
+          {
+            "label": "Wisevoter — Standard Lesotho Bank Links Lesotho to CIPS",
+            "url": "https://wisevoter.com/world/2026/12/02/standard-lesotho-bank-direct-cips-access"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "P15 — whether Mali/Niger follow Burkina out of EITI",
+      "P2 — denuclearization language absent from both Beijing and now Seoul's budget priorities",
+      "P31 — CIPS onboarding pace in southern Africa vs Pix-UPI pilot talk",
+      "Perkoa refinery 2027 processing target as the Sahel's absorption clock",
+      "DPRK submarine hull completion timeline vs Seoul's defense budget reaction"
+    ]
+  },
+  {
     "date": "2026-12-03",
     "items": [
       {

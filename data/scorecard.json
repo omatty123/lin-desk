@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03",
-  "edition": 154,
+  "updated": "2026-12-04",
+  "edition": 155,
   "board": [
     {
       "name_zh": "多极化",
@@ -69,32 +69,16 @@
       "name_zh": "萨赫勒/非盟",
       "name_en": "AES / Sahel",
       "trend": "up",
-      "verdict": "Traoré presided over the Perkoa restart ceremony himself; a $66M tech/engineering academy opened the same week, and Iran's outgoing ambassador publicly credited Burkina Faso's 'sovereignist policies.' Processing capacity and technical infrastructure are accumulating, not just the mine count. The cost side surfaced too — leaked data putting Russian soldier deaths in Mali above 300.",
-      "watching": "Perkoa refinery timeline through 2027; whether Russian casualty disclosures affect Bamako's or Ouagadougou's posture toward Moscow",
+      "verdict": "Burkina's withdrawal from EITI, paired with the new domestic oversight body SPTSE, moves revenue accounting entirely inside Ouagadougou's own hands — a sovereignty move, not a transparency failure. This lands the same week as Perkoa's restart and the tech academy opening: the infrastructure and institutional drive now moves in step.",
+      "watching": "Whether Mali and Niger exit EITI in turn; SPTSE's first published audit figures against Perkoa's output.",
       "sources": [
         {
-          "label": "Bénin Web TV — Burkina Faso: Perkouan zinc mine restarts, refinery planned for 2027",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVG1PZEd4enNYTHp0czVveGxpWEpCLTl4UzJTdlVfZklJYllUOHJuczFvckhVYkFPSlBfY3ZhR2FmeXpsYXRxeGJ1dDBrNU5DWmRiMGhiLW84MEo2VXZ1QWY1dE5xQ2VYZ3FSdkFqemVRY2t1NXFYMldYWmhxWTlDOE9QSl9CUERRQ3BWNnAzbHAwU0Vhc1Bv?oc=5"
+          "label": "Financial Afrik — Mining: Burkina Faso Withdraws from the EITI Amid Divergences",
+          "url": "https://www.financialafrik.com/en/2026/12/03/mining-burkina-faso-withdraws-from-the-eiti-amid-divergences/"
         },
         {
-          "label": "leFaso.net - L'actualité au Burkina Faso — Mine de Perkoa : Le Burkina Faso relance l’exploitation après quatre années d’interruption",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qRmI2ZEtkamFINjBmWEtkbHpTYkwtNkw2aGY5NV90M1lXWTVFTWhuc2t6VEx3blVnX0RFQTNEbXZyNUVqT2FUM0F2N09RQ2YxNU13?oc=5"
-        },
-        {
-          "label": "Aconews — Burkina Faso : Le Capitaine Ibrahim Traoré préside la cérémonie de relance de la mine polymétallique de Perkouan après quatre ans ",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSlFaRHlNcWRUR050aWp0cXNTWjB0SHhvNlNMUWZieHhQcUNGTzhYS083alVQbEVtVDQtNVEtNks3LTZkcVRXb290dTl5bENWYlZZZVRDNVFVaXp6ZVkwQzBGeVdjVjZkQ2EtWUkwSS11MEtXYkhFbUlnQU1MVVVibGpzWnpnWnhUb0pmSThBNG52SW5JSEhOWXpST1lZbG5lUVdXd1dkbVJLeF9udlJtLU1ZQUJpcWxhY2s5d1pFRGpkamJfODh0bU9VUEJCVUNqSFhzMUxOVWE0RjJTZ0NNUl9LeXBSMDRobU9N?oc=5"
-        },
-        {
-          "label": "Firstpost — 'We Are Not Lesser Humans': Ibrahim Traore Launches Tech Academy in Burkina Faso | Firstpost Africa",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdS1nUmp3V3lUWnh0b2tXZEdPelFEc3I2R3daUHlFdXlUR2RxaXlqbVNMLXdwSjgyYVVVZkMta0w0SEdadkVkUkp2Ny1ZTXFibWdRVERoaDhxS1AtZTRFUDdSeDYzV2ZkODExS3YyN2VxVmRCRzQwVm1fOXJzcVZDb0xtOHZJbWs3WjRwNU02YmVrSmJrSHNxRjZhdHA0Ukc5TmRpM21rMVE5V3lKRFRkUmtLZlQ5dnF6cUlBYXROY1hlOUpqemU5dXF1c1NBc0ZvV3VadHBRdTNMOGktRWpiX0FrRGdrcjFiUnAtdDhIVdIB9AFBVV95cUxOc0FLbUE1SEhOb1l1VzdWQ2Nrdno0d2ZPSmhTVmlZNlhsQ2lQWThwMWdIYzdzSFJIQzZ2elRCNVhxcTdCdnpUTC1waDJOYml3UFRGSGplOHBERmw3ZDlqQ0xFSnJKZzlhM2otckpaTG1mcnhkcHdkU0Y2TTdwQlR3dWRxUThrQTVCTFY0YXZvdERpVXlxdmJvWXpaSTRURGpDV2pwQmZweVJPc2dlcXBpZlJmeTAtSzZsVW1xLVl1SUxNTlVkN1VjNE9xUFhTZm9NRXdUQ1VQQjg2ZFhIZGJ3SHFFdG83SUJyRXFQNGtYdk9fT0JL?oc=5"
-        },
-        {
-          "label": "Business Insider Africa — Gold-rich Burkina Faso opens $66 million academy to train its citizens as nuclear and aerospace engineers and redu",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcVhPMzd5cGozMFhSek43REhEd09tTnpScmRUdEc3NEtfbmYybkIzeHBSTDJzMWlVYkI2VlZUeVYwdkRoQU1zUFlEZzBUWGRYVXhYSldZRlhESjladnNkSzdDSUh0YUt1dGQ3bGhZVXpkdmpod0RSYXpFRm9pZ2VLWF9Ed2stczVFWW1XUXU0Y1dyY1M1TklXM3BxM0tDVVl0d0w4OC12cHhtZktxT1VmeEJvelpnS3NrRWc2djFnMXdUOHM5eDNOSmlGWWtzS0dHTlBz?oc=5"
-        },
-        {
-          "label": "The Guardian — More than 300 Russians killed as Moscow props up Mali’s junta, leaked data reveals",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM0Fta1BkcGNCQ3ZRMmRYZ055QmhtMjNuQW83d0hUbWJEOGo3SmloTmdENnZmdFQwS0ptVlRFWGFocS1BNGhSNm1xMGdPdEpSVnA1Z0FjY0YwTkVObnctcS01WXRleXlxZUJNRk1zYU9YNlZRcFZJNm1OcklnczhRbzBfc1ROeFJDSmxhMm9LOUNBeEtEd3p2NVlfamo?oc=5"
+          "label": "Bénin Web TV — Burkina Faso : un nouvel organe pour surveiller les revenus miniers",
+          "url": "https://beninwebtv.bj/burkina-faso-transparence-revenus-miniers-sptse/"
         }
       ]
     },
