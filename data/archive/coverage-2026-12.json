@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-05",
+    "items": [
+      {
+        "text": "PYONGYANG'S HULL CLEARS ITS LAST STAGE — Seoul's own Defense Intelligence Agency assesses that construction on North Korea's nuclear-powered submarine hull has reached its 'final stage' — confirmed from imagery Pyongyang itself released.",
+        "links": [
+          {
+            "label": "source — Construction on North Korean nuclear submarine’s hull in ‘final stage’: Seoul",
+            "url": "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/"
+          }
+        ]
+      },
+      {
+        "text": "WASHINGTON COURTS KIM WHILE FENCING OUT HIS PATRONS — Trump again hinted at meeting Kim Jong-un even as US Forces Korea stood up a joint 'cell' with Seoul explicitly to keep China and Russia out of any war with the North.",
+        "links": [
+          {
+            "label": "source — (LEAD) Trump again hints at possibility of meeting N. Korean leader",
+            "url": "https://en.yna.co.kr/view/AEN20261205000251315"
+          },
+          {
+            "label": "source — US, ROK set up ‘cell’ to keep China and Russia out of a war with North Korea",
+            "url": "https://www.nknews.org/2026/12/us-rok-set-up-cell-to-keep-china-and-russia-out-of-a-war-with-north-korea/"
+          }
+        ]
+      },
+      {
+        "text": "A FEDERAL JUDGE LOOSENS WISCONSIN'S RECALL MACHINERY — A federal judge struck down Wisconsin's law barring nonresidents from collecting recall-petition signatures, widening the field for the next recall drive against anyone in Madison.",
+        "links": [
+          {
+            "label": "WPR — Judge strikes down Wisconsin law barring nonresidents from collecting recall signatures",
+            "url": "https://www.wpr.org/news/wisconsin-law-nonresidents-recall-signatures-struck-down"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "P2 — denuclearization language still absent from Beijing and now Seoul's own budget priorities",
+      "Submarine hull completion timeline vs. Seoul's defense budget reaction",
+      "US-ROK 'cell' mandate details — does it extend beyond deterrence into active exclusion of PRC/Russia diplomacy",
+      "Wisconsin recall-signature ruling — first test case to use the wider nonresident pool",
+      "Trump-Kim meeting hints — venue and preconditions, if any materialize"
+    ]
+  },
+  {
     "date": "2026-12-04",
     "items": [
       {

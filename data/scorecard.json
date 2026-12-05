@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "edition": 155,
+  "updated": "2026-12-05",
+  "edition": 156,
   "board": [
     {
       "name_zh": "多极化",
@@ -52,16 +52,20 @@
       "name_zh": "朝鲜立场",
       "name_en": "DPRK position",
       "trend": "up",
-      "verdict": "Kim's China state visit closed with Yonhap's own experts calling it an elevation of bilateral ties giving Pyongyang 'greater leverage' — and still no denuclearization language from Beijing. The itinerary (Tianjin, economic sites) reads as development diplomacy, not security theater.",
-      "watching": "Whether the elevated-leverage framing produces concrete trade terms; Seoul's record defense budget as the mirror reaction",
+      "verdict": "Seoul's own intelligence confirms the submarine hull in 'final stage,' Trump keeps dangling a Kim meeting, and USFK just stood up a cell to keep China and Russia out of any Korea war — three signals in 48 hours that Washington treats Pyongyang as a serious, semi-independent actor it must both court and fence. Denuclearization language remains absent throughout.",
+      "watching": "Whether the US-ROK cell's mandate extends to diplomatic exclusion, not just wartime deconfliction; any Trump-Kim venue confirmation",
       "sources": [
         {
-          "label": " — (News Focus) Kim-Xi summit elevates bilateral ties, gives Pyongyang greater leverage: experts",
-          "url": "https://en.yna.co.kr/view/AEN20261203009400315"
+          "label": " — Construction on North Korean nuclear submarine’s hull in ‘final stage’: Seoul",
+          "url": "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/"
         },
         {
-          "label": " — (3rd LD) N. Korea's Kim wraps up state visit to China: Beijing",
-          "url": "https://en.yna.co.kr/view/AEN20261203000353315"
+          "label": " — US, ROK set up ‘cell’ to keep China and Russia out of a war with North Korea",
+          "url": "https://www.nknews.org/2026/12/us-rok-set-up-cell-to-keep-china-and-russia-out-of-a-war-with-north-korea/"
+        },
+        {
+          "label": " — (LEAD) Trump again hints at possibility of meeting N. Korean leader",
+          "url": "https://en.yna.co.kr/view/AEN20261205000251315"
         }
       ]
     },
