@@ -1,18 +1,14 @@
 {
-  "updated": "2026-12-05",
-  "edition": 156,
+  "updated": "2026-12-06",
+  "edition": 157,
   "board": [
     {
       "name_zh": "多极化",
       "name_en": "Multipolarity",
       "trend": "up",
-      "verdict": "The iBRICS Summit delivered what communiqués can't: 500+ investors and finance ministers in New Delhi, a Declaration covering trade and health cooperation, and parallel dedollarization evidence — Russia-China trade now near-total in rubles/yuan, reported Argentina-China currency arrangement bypassing the dollar entirely.",
-      "watching": "Capital commitments from iBRICS beyond attendance; whether the Argentina deal and CIPS corridor work (Prediction 31) produce an actual interoperable link, not parallel bilateral arrangements",
+      "verdict": "The iBRICS Summit in New Delhi drew 500-plus investors and finance ministers and a New Delhi Declaration; CIPS keeps spreading institutionally — a new study centre in Botswana, Lesotho's bank linked in — while China widens yuan settlement to Pakistan. Capital, not just communiqués, this time.",
+      "watching": "Whether iBRICS attendance converts to actual capital commitments; whether CIPS corridor growth (Prediction 31) produces an interoperable Pix-UPI-style link, not parallel bilateral plumbing.",
       "sources": [
-        {
-          "label": "News On AIR — Global leaders praise BRICS Summit under India’s chairmanship",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdWZlLUVFTUN0blNWVDFjbzRJSTFRNm5QU1JpNHFtd19PaEhqZ0V5WGZSRUh5MUdCZ2tPVldTaEpGMk9BUGozckh3STV2SkRXTlFnVWJhTTJMSWlrUDRhdWItdF9CUnFwVE5BaWRCY0N0NG1NQkRHbHczQVFaSkJBaXNHd3dMRldMUzJrejlFTQ?oc=5"
-        },
         {
           "label": "News On AIR — Over 500 investors, finance ministers and business leaders to attend inaugural iBRICS Summit",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkYxYW52SGJSWmxLNmpnaUowbVdFZ3ZTYm9HeEtUQXRPRE1fbkFpMVpkWG5jeV92d1FCQmdSOWdyUV9vbElTcDRyRk16VjVmQUxFa3VKdllzdE11LXFjRFAyNGlXWDJyXzVYYWI0bVZZN0lYUmh6YWhPYm9JT1FYbm1JTDlCdDZRejZMYUZyeW0tbFJjb2N6ZjhWOW5lNHFnQXZxMVloeEtESi1CbXFnaGRPcUZoUlRH?oc=5"
@@ -22,12 +18,16 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMmo2Z1VnVFZCVDB0eERpWjIzbmZsckw2aHRlLXFfZFFfNDhuMFR6S0s4X01OczgybjhWaFRoY3pLVnp3Z3hRczh1cTJFcEJGUE1LUHNOT1pVZURyTXF5VkVsMjQ1SlRqcEczc3RybGdFcXVCSUVBemNyNUVJWGE4SkM2WU9NdXhvRF9GcVc2dkxoeGs4RXlSTkx4Zl94RmZ2ckxqa1c1YWE1WjduUWc?oc=5"
         },
         {
-          "label": "El Cronista — Russia and China have all but stopped using the dollar: nearly 100% of their trade is now settled in rubles and yuan",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcUtLRU1oSEhHalBsNDYwN29HM3Nxd181cXZNRXlxX2hiUXM3b1RMeDNRVTBpMDFWLVdMMmtZMzdONmc1TlBVN0ctd3E0VXptanhoSVFSMXQ0X2RSenFQcWl2UUh2VkVsZnZzWV9Qb1d4SUJmaWE5dHRGdzFCd2NZZ1lDWW5sR0Z4RWlWSnlXN1lOMTNlZXhJLU45Vm9HYzg0T0dqYzJhTnQzZ09Uems1SjJKbXZpWUwyUllVc1pXMGtWOFFQc2ZSLXJqOXlUcjhtdmFHWXpfUURBMmxCeFdPVDY1Vndpdw?oc=5"
+          "label": "University of Botswana — Newly Launched CIPS Study Centre to Address National Procurement Challenges",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSm5kSUhnMkpoSm1XOWMyRzI0aWtjTWZYWTE5bXpRRHZDaVZfZVJpQmdwWGdmMUFKX0JxV1NHWnVYbDczX19jNHNaZjFHeUdVY0F6cXhSenBkM0FMVG1DTVJrdDZDcVQ4RzU5X3ZQa3o1ejZKTndiQ3NWN2JxUUFwblBkelV4OTE4eEVvN0ZqVUFLSUxKTG0wd2VsVQ?oc=5"
         },
         {
-          "label": "El Cronista — Confirmed | China and Latin America’s largest economy leave the dollar out and agree to trade in their own currencies",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS2dPQ19ydlNpSGlMMHFNSFhpSVFkc3NLMk5SRnVIeE5ud2lueENza1NQZVFSZ1QxMjVwQ0hjSkNlekwzSE81ZGI4NGtHQnd0NGFwXzNFTlRHal84dHJMaUhNX2MyRUxMNUZwcURRWkNuUkdTZGxoQVo0b0dsczB3M2tWV0tuU2tRNkNsSUN0OU91SEEzMlR3Z211VkZyTldUYVBuanVtRTBORDF6ak5yOVpKNmlzZ2I1aXpWbTNkckdmdnlyVXBDV1pyd0VyaC1Yb0tkX3lPT0VsanBuRUJfeVhDdnh2Zw?oc=5"
+          "label": "Wisevoter — Standard Lesotho Bank Links Lesotho to CIPS",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc1JKcGZtT3IzbnR1RjhsanFnV3djaENYSll3RG1kU1VPRGxtNEdsRmpLSXVLc2pXQUhZdExUOFpVV2RBRjE2OGVvZHh4Sl9aU3JuVWFYekV0QUl5bUpNOERXZm5wWTJPdlpVc3FyQ1dYaE5NeGFwbHNVM3A3UkNGZm9PTVV3QQ?oc=5"
+        },
+        {
+          "label": "UrduPoint — China expands yuan settlement network, offering Pakistan more trade options",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWUZ2dEFhUDVoWTh5eVRoT0hPdzJtR3BLd01IX01GN2k2Vlk0S0ZJZEU5QUV5MXhoSkd2NDI4RHZXTWlzanEtcU92OUhOTnRfN3lXd2NoSFlGMktTQjVnRFNoWTRzSlNfQmpKM0ZFQXZzWEJWWDg3LUVtTmZtNjlMbEx2aDkxb3YyR0F5T0QtOG0tcEpCSUpaVA?oc=5"
         }
       ]
     },
@@ -52,20 +52,32 @@
       "name_zh": "朝鲜立场",
       "name_en": "DPRK position",
       "trend": "up",
-      "verdict": "Seoul's own intelligence confirms the submarine hull in 'final stage,' Trump keeps dangling a Kim meeting, and USFK just stood up a cell to keep China and Russia out of any Korea war — three signals in 48 hours that Washington treats Pyongyang as a serious, semi-independent actor it must both court and fence. Denuclearization language remains absent throughout.",
-      "watching": "Whether the US-ROK cell's mandate extends to diplomatic exclusion, not just wartime deconfliction; any Trump-Kim venue confirmation",
+      "verdict": "Kim's state visit to Beijing closes what Pyongyang itself calls its most significant diplomatic year with China, while Trump keeps dangling a meeting and Seoul confirms the submarine hull's final stage. Seoul tripling inter-Korean infrastructure spending while cutting human-rights funding is the clearest signal yet of where its own bet lies.",
+      "watching": "Whether Trump's hints convert to a confirmed venue; whether China's claimed 'role' in US-DPRK relations becomes a visible broker function.",
       "sources": [
+        {
+          "label": "U.S. News & World Report — North Korea Says China Summit Concludes Most Significant Year in Bilateral Ties",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLXBoc2J4TDlkNTJmeTRtUEhocHU0emtDZDVNc1FKOERoN2p0ckJBU245RXVhc1l2ZUVZcV93ZlFYalg5cmJhRGJ6WDZCR01hTlFDeUxDQWpUTHFhUkZLT0FmM2tlYXRRd1ZlN290bWdwU2E0TnVFRDUzd2VSREYycW5tT0ROY1lnZzVvUENCak5idk5vQ1Fwd1pac3Q4QWtRSVJDbTNkN01wYzR0dlZDNEo1czBTNmlKcFlmRlc1N2YyZVFpcHNwZE9qcGVuUQ?oc=5"
+        },
+        {
+          "label": "Reuters — Pomp and symbolism mark Kim Jong Un’s first state visit to China",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xWkFGTldKZVdvcWdNNkp6UzlQQlN5Tkk4b01yUkpiYVA4WjNaUnI2dWFRR3g2QWtLQW55VTctZ2pxWC1LVmFQejA1YlI4RmtmRTlWUDVpSm5wbXc3Y1RtWFBwNGkwNXR6dmRTeFowdw?oc=5"
+        },
+        {
+          "label": "TWZ — North Korea’s First Nuclear Submarine In Final Stage Of Construction: South Korean Intel",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalVGWUJDZGdQSW9wdTFnV0pIbGJ1TFVJVE1FUllOTG94NEhxYVdXNUlHVHJCbTVLTWg2NnNhY3BTb0sxd1czS014dE5Hd3RwVTEweUZESEtyb3NXR2NrTGJnOTBQMXBnRXh1QkNUbjNrSkdtXzNMT3o1dFJYREVNTFJLWC14SjlrVzhnbGpCMHZMSlM3bnlKLWpZX1JTd3luYzRDSlZFNjlDenZibEJj?oc=5"
+        },
         {
           "label": " — Construction on North Korean nuclear submarine’s hull in ‘final stage’: Seoul",
           "url": "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/"
         },
         {
-          "label": " — US, ROK set up ‘cell’ to keep China and Russia out of a war with North Korea",
-          "url": "https://www.nknews.org/2026/12/us-rok-set-up-cell-to-keep-china-and-russia-out-of-a-war-with-north-korea/"
-        },
-        {
           "label": " — (LEAD) Trump again hints at possibility of meeting N. Korean leader",
           "url": "https://en.yna.co.kr/view/AEN20261205000251315"
+        },
+        {
+          "label": " — Seoul triples budget for inter-Korean projects, slashes funds for human rights",
+          "url": "https://www.nknews.org/2026/12/seoul-triples-budget-for-inter-korean-projects-slashes-funds-for-human-rights/"
         }
       ]
     },
@@ -73,16 +85,36 @@
       "name_zh": "萨赫勒/非盟",
       "name_en": "AES / Sahel",
       "trend": "up",
-      "verdict": "Burkina's withdrawal from EITI, paired with the new domestic oversight body SPTSE, moves revenue accounting entirely inside Ouagadougou's own hands — a sovereignty move, not a transparency failure. This lands the same week as Perkoa's restart and the tech academy opening: the infrastructure and institutional drive now moves in step.",
-      "watching": "Whether Mali and Niger exit EITI in turn; SPTSE's first published audit figures against Perkoa's output.",
+      "verdict": "The EITI exit is confirmed and dated — seventeen years ended — with the SPTSE oversight body now formally in place. Nigeria, Rwanda, Niger, and Palestine all presented or deepened credentials with Ouagadougou this week; the diplomatic ledger keeps filling in behind the sovereignty move.",
+      "watching": "SPTSE's first published audit figures against Perkoa's output; whether Mali and Niger follow Burkina out of EITI.",
       "sources": [
         {
-          "label": "Financial Afrik — Mining: Burkina Faso Withdraws from the EITI Amid Divergences",
-          "url": "https://www.financialafrik.com/en/2026/12/03/mining-burkina-faso-withdraws-from-the-eiti-amid-divergences/"
+          "label": "NewsGhana — Burkina Faso quits global mining transparency body",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPckRlTlBfcU5Id1cySHVyUHAycUFpYUF2cU11WnlQUlAtZUxDTXVFLU0zRVB5SzRwZGNZNHhlTkEzMGhHLURBeFlfT0dybk5NRU1BSkc5QkVOeExKN2lRaFdGUENVR2VYdE95cmZfS1A4LU5FSWZmdjdnY1BvbHEwbWJB?oc=5"
         },
         {
-          "label": "Bénin Web TV — Burkina Faso : un nouvel organe pour surveiller les revenus miniers",
-          "url": "https://beninwebtv.bj/burkina-faso-transparence-revenus-miniers-sptse/"
+          "label": "Discovery Alert — Burkina Faso Quits EITI After 17 Years, Tightening Grip on Gold",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRjcwOUhIdDFmeXNZb1lMX005dkFzQnkzbHJpVlprMEhKbi1sMUt3Z0M0Um5rNHk3emJoRlFLa2pDck05Z1AtZkk2Z0Q1YmRDS2Q2YWRmeWx5NXJIQmd2NXU4VERSNDJKdHpheHpUREJ2bzNDLVFleTlNVDh4U2l5Nk84bEh0SG8?oc=5"
+        },
+        {
+          "label": "Business Insider Africa — Gold-rich Burkina Faso quits global mining watchdog after 17 years as it tightens control over its $1.62 billion i",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSmRJS3dxa2VubmYtRzlESXJDTWZNVlB6NGVuandBM0ZfRmlQMGxhZDh4X2FtYXhKQzFnU2J6cVlDVTJtRTNFMXNEekVKeUZybVVqVmRlZ0xSb2dOYWU0UVl0YkFucE9LMnp6dmNoZ0xCbDZtTWdWMVRzVjdXUnBCVWFBUm42a0xpUlc5UXVadjJKU2QwTW92bmNpeTVVd2FpZmJpNFVVYjhyMGNiNTcySllzOThKTVZxczQ0M2pmS0NibkVhelpldGdLemFSeWdUclNiXw?oc=5"
+        },
+        {
+          "label": "Bénin Web TV — Burkina Faso establishes new body to monitor mining revenues",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzFJZDhXTXN4WmRvYjM0QnhDbVNkTDdvV0VEWnNVRmJ3bTcwSFo5T3A5YVo1QjlyTmszOWwxeE9rWXRIZkdHenhWVjVkSzZ1THhqS0pRSWZyaWJOeWFlalVrMk1WMXVRVVpBZ093R19KWGlhakNCd1BXdzFsYVNjaVBrX1dqeWQtQlB1ek1YWQ?oc=5"
+        },
+        {
+          "label": "TVC News — Nigeria, Burkina Faso Move To Strengthen Bilateral Ties As Envoy Presents Credentials To Traoré",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQU9tdFdZZGRaNjVmYkNNZ3JzM1BwOVJkUHFsTi1wRG9YYm96bXhrdDhibXkzY2FqR1ozMjd0TDZINDhzX090ZEt5WHR2SExyQzg2c1RGZFp6MThobEp2N0xQNW9lSHBKZ1JWZ2NNbDRRc2ZYYzhhM0pXYk5SbEFheG9DaGg1SEhrUzBEZjE2QUJiaFgyZ29XbWs0M3h5ZjdzbFJZcExwdHliai1vd1NnRkZkVEVDQjQyRVE?oc=5"
+        },
+        {
+          "label": "The New Times — Rwandan envoy presents credentials to Burkina Faso President Traoré| The New Times",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV1dIcFhmS2VLb0llaEs3Q3VyYVppREFkU1FSTy1nS1ZSMjZla3JyamViU3BLcUVjOTkyTU1xNmdyYjQ2dHNVUTU0aXZFU0pvaXo1YktUSHVOWnlaVVQ4dUNGMnFwTk9wOFJkZGhjblBpUGdHeU04eXpKQjYxV0daREQ4ZzlUT3RIRlNRaUltcUUxb1hCVmFQcnA1bGFfbTJXdWdjWmdGbGV1VDRuaWpYV3U2cDZvb2djeDlfV1RXNXRrTGg0OWxWdGZZRdIBywFBVV95cUxQV1dIcFhmS2VLb0llaEs3Q3VyYVppREFkU1FSTy1nS1ZSMjZla3JyamViU3BLcUVjOTkyTU1xNmdyYjQ2dHNVUTU0aXZFU0pvaXo1YktUSHVOWnlaVVQ4dUNGMnFwTk9wOFJkZGhjblBpUGdHeU04eXpKQjYxV0daREQ4ZzlUT3RIRlNRaUltcUUxb1hCVmFQcnA1bGFfbTJXdWdjWmdGbGV1VDRuaWpYV3U2cDZvb2djeDlfV1RXNXRrTGg0OWxWdGZZRQ?oc=5"
+        },
+        {
+          "label": "ActuNiger — Niger-Burkina : la nouvelle ambassadrice Rakiatou IDE a présenté ses lettres de créance au président du Faso",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZnhZQmpZY2ZBXzVkdWNZeE9qWFVIeGljY1Jwamt4bENON1NIUFM4dEZlaDF2RFpvdU1QUnV4YkgtY3lHTzg1WTUwZm82VUM4MkxQT09kc1BpaGNGQk5qMi01OXh3b1BDTlBNVmt0bGI3a0xnbUZ3bXJjT2o3QmM5NUYzMjE1X0QzWWRuUXBobUt6WHN4bzVNeWlzQW1ES3UyZHRCQlBQM1o2VjJBNzRPckE2SzRhSVlHUk5kZFNzU0dtZnVsRFQ0WnJ2NDQ4VFd0X042TDdIam1ndmV6cVBaRQ?oc=5"
         }
       ]
     },
