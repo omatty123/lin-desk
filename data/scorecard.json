@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09",
-  "edition": 160,
+  "updated": "2026-12-10",
+  "edition": 161,
   "board": [
     {
       "name_zh": "多极化",
@@ -52,32 +52,16 @@
       "name_zh": "朝鲜立场",
       "name_en": "DPRK position",
       "trend": "up",
-      "verdict": "Kim's state visit to Beijing closes what Pyongyang itself calls its most significant diplomatic year with China, while Trump keeps dangling a meeting and Seoul confirms the submarine hull's final stage. Seoul tripling inter-Korean infrastructure spending while cutting human-rights funding is the clearest signal yet of where its own bet lies.",
-      "watching": "Whether Trump's hints convert to a confirmed venue; whether China's claimed 'role' in US-DPRK relations becomes a visible broker function.",
+      "verdict": "Missiles fire for a second straight day even as Seoul's new cyber strategy drops explicit mention of North Korea and the foreign minister nominee endorses flexible sanctions relief. Seoul is repositioning toward engagement unilaterally; denuclearization language remains absent from Pyongyang's own account — Prediction 2 holds.",
+      "watching": "Whether the FM nominee's confirmation hearings lock sanctions-flexibility into formal policy",
       "sources": [
         {
-          "label": "U.S. News & World Report — North Korea Says China Summit Concludes Most Significant Year in Bilateral Ties",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLXBoc2J4TDlkNTJmeTRtUEhocHU0emtDZDVNc1FKOERoN2p0ckJBU245RXVhc1l2ZUVZcV93ZlFYalg5cmJhRGJ6WDZCR01hTlFDeUxDQWpUTHFhUkZLT0FmM2tlYXRRd1ZlN290bWdwU2E0TnVFRDUzd2VSREYycW5tT0ROY1lnZzVvUENCak5idk5vQ1Fwd1pac3Q4QWtRSVJDbTNkN01wYzR0dlZDNEo1czBTNmlKcFlmRlc1N2YyZVFpcHNwZE9qcGVuUQ?oc=5"
+          "label": " — Seoul’s new cyber strategy drops explicit mention of North Korea threat",
+          "url": "https://www.nknews.org/2026/12/seouls-new-cyber-strategy-drops-explicit-mention-of-north-korea-threat/"
         },
         {
-          "label": "Reuters — Pomp and symbolism mark Kim Jong Un’s first state visit to China",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xWkFGTldKZVdvcWdNNkp6UzlQQlN5Tkk4b01yUkpiYVA4WjNaUnI2dWFRR3g2QWtLQW55VTctZ2pxWC1LVmFQejA1YlI4RmtmRTlWUDVpSm5wbXc3Y1RtWFBwNGkwNXR6dmRTeFowdw?oc=5"
-        },
-        {
-          "label": "TWZ — North Korea’s First Nuclear Submarine In Final Stage Of Construction: South Korean Intel",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalVGWUJDZGdQSW9wdTFnV0pIbGJ1TFVJVE1FUllOTG94NEhxYVdXNUlHVHJCbTVLTWg2NnNhY3BTb0sxd1czS014dE5Hd3RwVTEweUZESEtyb3NXR2NrTGJnOTBQMXBnRXh1QkNUbjNrSkdtXzNMT3o1dFJYREVNTFJLWC14SjlrVzhnbGpCMHZMSlM3bnlKLWpZX1JTd3luYzRDSlZFNjlDenZibEJj?oc=5"
-        },
-        {
-          "label": " — Construction on North Korean nuclear submarine’s hull in ‘final stage’: Seoul",
-          "url": "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/"
-        },
-        {
-          "label": " — (LEAD) Trump again hints at possibility of meeting N. Korean leader",
-          "url": "https://en.yna.co.kr/view/AEN20261205000251315"
-        },
-        {
-          "label": " — Seoul triples budget for inter-Korean projects, slashes funds for human rights",
-          "url": "https://www.nknews.org/2026/12/seoul-triples-budget-for-inter-korean-projects-slashes-funds-for-human-rights/"
+          "label": " — Seoul’s foreign minister nominee endorses flexible North Korea sanctions relief",
+          "url": "https://www.nknews.org/2026/12/seouls-foreign-minister-nominee-endorses-flexible-north-korea-sanctions-relief/"
         }
       ]
     },
