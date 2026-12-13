@@ -1,33 +1,25 @@
 {
-  "updated": "2026-12-12",
-  "edition": 162,
+  "updated": "2026-12-13",
+  "edition": 163,
   "board": [
     {
       "name_zh": "多极化",
       "name_en": "Multipolarity",
-      "trend": "up",
-      "verdict": "The iBRICS Summit in New Delhi drew 500-plus investors and finance ministers and a New Delhi Declaration; CIPS keeps spreading institutionally — a new study centre in Botswana, Lesotho's bank linked in — while China widens yuan settlement to Pakistan. Capital, not just communiqués, this time.",
-      "watching": "Whether iBRICS attendance converts to actual capital commitments; whether CIPS corridor growth (Prediction 31) produces an interoperable Pix-UPI-style link, not parallel bilateral plumbing.",
+      "trend": "steady",
+      "verdict": "The week added institutional plumbing: Stanbic IBTC in Nigeria launched CIPS integration for China trade, and BRICS chair India kept the summit agenda running. Both are bilateral corridors and declarations. None is the interoperable fast-payment link Prediction 31 needs.",
+      "watching": "Any announced link between two BRICS fast-payment systems, which is the test for Prediction 31.",
       "sources": [
         {
-          "label": "News On AIR — Over 500 investors, finance ministers and business leaders to attend inaugural iBRICS Summit",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkYxYW52SGJSWmxLNmpnaUowbVdFZ3ZTYm9HeEtUQXRPRE1fbkFpMVpkWG5jeV92d1FCQmdSOWdyUV9vbElTcDRyRk16VjVmQUxFa3VKdllzdE11LXFjRFAyNGlXWDJyXzVYYWI0bVZZN0lYUmh6YWhPYm9JT1FYbm1JTDlCdDZRejZMYUZyeW0tbFJjb2N6ZjhWOW5lNHFnQXZxMVloeEtESi1CbXFnaGRPcUZoUlRH?oc=5"
+          "label": "How we made it in Africa — Stanbic IBTC Bank leads charge in Nigeria-China trade with CIPS integration launch",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OWkFUMmtCaEhOanBWMTl0YlZfd2wtREowbWtzTG5GOWFKdk9iNUt3cnJva29TalFfSWI4aTBMOFg1RTMzbzVUa2hudUZJT1c3a3luWFlHcDQ2dDl5UzR2U1BjVGN5bk5mYW16SFh4RlBhTTZLUm5GSVNQWQ?oc=5"
         },
         {
           "label": "News On AIR — WHO Director General praises New Delhi Declaration adopted during the BRICS Summit 2026",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMmo2Z1VnVFZCVDB0eERpWjIzbmZsckw2aHRlLXFfZFFfNDhuMFR6S0s4X01OczgybjhWaFRoY3pLVnp3Z3hRczh1cTJFcEJGUE1LUHNOT1pVZURyTXF5VkVsMjQ1SlRqcEczc3RybGdFcXVCSUVBemNyNUVJWGE4SkM2WU9NdXhvRF9GcVc2dkxoeGs4RXlSTkx4Zl94RmZ2ckxqa1c1YWE1WjduUWc?oc=5"
         },
         {
-          "label": "University of Botswana — Newly Launched CIPS Study Centre to Address National Procurement Challenges",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSm5kSUhnMkpoSm1XOWMyRzI0aWtjTWZYWTE5bXpRRHZDaVZfZVJpQmdwWGdmMUFKX0JxV1NHWnVYbDczX19jNHNaZjFHeUdVY0F6cXhSenBkM0FMVG1DTVJrdDZDcVQ4RzU5X3ZQa3o1ejZKTndiQ3NWN2JxUUFwblBkelV4OTE4eEVvN0ZqVUFLSUxKTG0wd2VsVQ?oc=5"
-        },
-        {
-          "label": "Wisevoter — Standard Lesotho Bank Links Lesotho to CIPS",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc1JKcGZtT3IzbnR1RjhsanFnV3djaENYSll3RG1kU1VPRGxtNEdsRmpLSXVLc2pXQUhZdExUOFpVV2RBRjE2OGVvZHh4Sl9aU3JuVWFYekV0QUl5bUpNOERXZm5wWTJPdlpVc3FyQ1dYaE5NeGFwbHNVM3A3UkNGZm9PTVV3QQ?oc=5"
-        },
-        {
-          "label": "UrduPoint — China expands yuan settlement network, offering Pakistan more trade options",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWUZ2dEFhUDVoWTh5eVRoT0hPdzJtR3BLd01IX01GN2k2Vlk0S0ZJZEU5QUV5MXhoSkd2NDI4RHZXTWlzanEtcU92OUhOTnRfN3lXd2NoSFlGMktTQjVnRFNoWTRzSlNfQmpKM0ZFQXZzWEJWWDg3LUVtTmZtNjlMbEx2aDkxb3YyR0F5T0QtOG0tcEpCSUpaVA?oc=5"
+          "label": "News On AIR — Global leaders praise BRICS Summit under India’s chairmanship",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdWZlLUVFTUN0blNWVDFjbzRJSTFRNm5QU1JpNHFtd19PaEhqZ0V5WGZSRUh5MUdCZ2tPVldTaEpGMk9BUGozckh3STV2SkRXTlFnVWJhTTJMSWlrUDRhdWItdF9CUnFwVE5BaWRCY0N0NG1NQkRHbHczQVFaSkJBaXNHd3dMRldMUzJrejlFTQ?oc=5"
         }
       ]
     },
@@ -51,17 +43,29 @@
     {
       "name_zh": "朝鲜立场",
       "name_en": "DPRK position",
-      "trend": "up",
-      "verdict": "Missiles fire for a second straight day even as Seoul's new cyber strategy drops explicit mention of North Korea and the foreign minister nominee endorses flexible sanctions relief. Seoul is repositioning toward engagement unilaterally; denuclearization language remains absent from Pyongyang's own account — Prediction 2 holds.",
-      "watching": "Whether the FM nominee's confirmation hearings lock sanctions-flexibility into formal policy",
+      "trend": "steady",
+      "verdict": "Pyongyang said its nuclear status 'will remain unchanged forever' and called 'denuclearization' its enemy after the US-ROK NCG meeting. Seoul's intelligence nominee still calls the North both a threat and a dialogue partner, and wants a pragmatic approach. Engagement talk in Seoul, a closed door in Pyongyang. Nothing yet from Beijing on the word, so Prediction 2 stays open.",
+      "watching": "Whether any PRC statement revives 'denuclearization'; North Korean attendance at the Chinese airshow as a sign of defence ties.",
       "sources": [
         {
-          "label": " — Seoul’s new cyber strategy drops explicit mention of North Korea threat",
-          "url": "https://www.nknews.org/2026/12/seouls-new-cyber-strategy-drops-explicit-mention-of-north-korea-threat/"
+          "label": " — N. Korea says nuclear status 'will remain unchanged forever'",
+          "url": "https://en.yna.co.kr/view/AEN20261210012100315"
         },
         {
-          "label": " — Seoul’s foreign minister nominee endorses flexible North Korea sanctions relief",
-          "url": "https://www.nknews.org/2026/12/seouls-foreign-minister-nominee-endorses-flexible-north-korea-sanctions-relief/"
+          "label": " — (LEAD) N. Korea denounces S. Korea-U.S. NCG meeting, calls 'denuclearization' its enemy",
+          "url": "https://en.yna.co.kr/view/AEN20261211000651315"
+        },
+        {
+          "label": " — Kim Yo Jong blasts US-ROK nuclear talks, reaffirms North Korea’s nuclear status",
+          "url": "https://www.nknews.org/2026/12/kim-yo-jong-blasts-us-rok-nuclear-talks-reaffirms-north-koreas-nuclear-status/"
+        },
+        {
+          "label": " — North Korea is both a threat and dialogue partner for Seoul, intel nominee says",
+          "url": "https://www.nknews.org/2026/12/north-korea-is-both-a-threat-and-dialogue-partner-for-seoul-intel-nominee-says/"
+        },
+        {
+          "label": " — North Korean military attachés spotted at China’s biggest airshow",
+          "url": "https://www.nknews.org/2026/12/north-korean-military-attaches-spotted-at-chinas-biggest-airshow/"
         }
       ]
     },
@@ -69,12 +73,32 @@
       "name_zh": "萨赫勒/非盟",
       "name_en": "AES / Sahel",
       "trend": "up",
-      "verdict": "A Canadian court voided Franco-Nevada's 2014 Burkina gold-streaming deal within days of the EITI exit — the legal track now matches the sovereignty rhetoric. Combined with the $1.5bn gold push and a wave of new envoy credentials, Ouagadougou is consolidating faster than its critics can file counter-measures.",
-      "watching": "Whether Mali or Niger pursue similar legal challenges to legacy mining concessions; SPTSE's first audit figures",
+      "verdict": "Ouagadougou spent the week receiving visitors. Ghana's Mahama signed ten accords covering rail, the Paga inland port and 200MW more power, and Benin's Wadagni came too. The National Day parade showed home-built vehicles and Chinese-made air defence. Critics point to the gap between sovereignty talk and the security picture; the diplomacy is what moved.",
+      "watching": "Whether the Ghana rail and power accords get financing and dates; any Israeli or French move that touches Prediction 18 or 15.",
       "sources": [
         {
-          "label": "Simply Wall St — Franco Nevada (TSX:FNV) Court Ruling Voids 2014 Burkina Faso Gold Deal",
-          "url": "https://simplywall.st/stocks/ca/materials/tsx-fnv/franco-nevada-shares/news/franco-nevada-tsxfnv-court-ruling-voids-2014-burkina-faso-go"
+          "label": "La Nouvelle Tribune — Le Burkina Faso et le Ghana signent 10 accords lors de la visite de Mahama à Ouagadougou",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMU1YMjV1bm1UWFlweDRfVHZVRThWOHc3QUh2NlM5UUNSdGdFLUMyMGZyVTB2UjQySjd6dkx5aHJKMkpMYWpwVDVtSnk3bVhMYVVUV010NmxVbnBQZG1PSnJYbFNvWk9IcUJ2T0VKYTFhTVN5ekx0cXpISTA4a0JYSF9OaFBWLVh2eUFsZjJpSy1Fd01XVVp4WS1ZbTg0WG1ldkpzMW9PR2xGajUyems1NFlIRmRKWXJsMDJzRTNWSGtXY2JZNnJN?oc=5"
+        },
+        {
+          "label": "Wisevoter — Ghana and Burkina Faso Sign Railway, Inland Port and Power Deals During Mahama Visit",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdHJzSnp5R1dJSXFDMUNNX0ktV09xLWtIclpTeVZwQUtlRS1CQ2YyVmhiRjAtSkYtdmt2bldPWWpZREwtZGlleDBvNEc3X2hsbFNCVDdZMEhMSDZtM01LWXpJeGlNZVdGLXVQV1BrWTBsMlczOXgwNG5rNVkwclpDMGQyX2VjNFVi?oc=5"
+        },
+        {
+          "label": "NewsGhana — Ghana and Burkina Faso back rail link, Paga port and 200MW more power",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ2ZfQlA5RnNRNDlBS1BoQzRsZ1JGOXJ2azhEREpuNVV3eXdOY2N4MEU0OWNzTEhsYlVITkcyNjFpajVQakNQNDZraHd6V2hpanBpM281QWMybVFUdV9keUNHWWxpZ1JPOEtNOW1oakZlcy1nVlBLbmk4NW9KVkp6MWJMYkI0RTVHcEdB?oc=5"
+        },
+        {
+          "label": "Afrik — Bénin-Burkina Faso : Wadagni et Traoré veulent donner un nouvel élan à leur coopération",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTlZVmZkMHRMYV9hb21OR3QzZlBDUjFhem5ycWRRUmh6NzFWTG9KX3FvQnpCSFJMdUN2WEdnZmprdG9SNGotQ2RUaWZja2tsR2lmdl9yVkpqc3VMMEJwZy1ZcWlXYXpMclBCYVl0UkstTFFmbnJlNThOaUlqc29XMWMwTE1pZkEtaGY0eXRrNWtuTnRSQm4tMlRfRU9uMWdWTUZNSjhVMlU1YVk?oc=5"
+        },
+        {
+          "label": "Business Insider Africa — Russian-backed Burkina Faso showcases Chinese-made defense systems intended to control its skies as Traore threate",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ3c1bU9EWERyZk1xUEFmOW9YcnRlQVFmRjlmd3JJVG9BRERZQ1RLb3k4TGJqNjFraHozNUVRUFVubVllNzFZR2dmZHhUbzR4WXpwSExLaFNQRFM4dS1qN3JZM1RNMVMwNXdCaWRWQ1FPZW5TdXdnOFMwcFQ1YWtTWXQzc2w1ZVBsNFBUbkZDalBReE1xOFJId2kyYUt1dnZzVkhlOXlhNXp5LTRfUDFSbmwwczh6Vjd6RVNCRnlPMzA5Tlh4cUtHQkJudDVWbm90?oc=5"
+        },
+        {
+          "label": "afrik soir — Burkina Faso : Entre discours de souveraineté et réalité sécuritaire, Ibrahim Traoré face à ses contradictions",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ0dqMVNfN0pMZ1UyWjRzUjZnWlhSOUYxbFp0dl9aTmVzY1lBT2RMRXp0Q2ZjTktyS3I5ZlNfdm9lSEtuY2cyU2I5QlE2NmxMWW1mYjZtOE45VHFKVE5ndmJMYzNqdFVvRVJUeFQwTDlNbE5FMXhwQjJxRnRXVU9jV3MtM1hLRlN1WFdJa1lUVXVUNVl5Q0l2RHJmaHZ0SEpsaGpQNVJUb0pWNHkxX1RQaWhXeGZNaDgtN0RLYWFwX01mM0xtNUs1VTh3?oc=5"
         }
       ]
     },
