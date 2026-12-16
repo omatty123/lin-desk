@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-16",
+    "items": [
+      {
+        "text": "OUAGADOUGOU CLOSES THE SKY, AND WASHINGTON ASKS ABOUT THE GOLD — AfrikMag and its echoes report that Captain Traoré has unveiled Chinese-supplied surface-to-air missiles.",
+        "links": [
+          {
+            "label": "AfrikMag — Burkina Faso : Ibrahim Traoré présente une nouvelle arme fournie par la Chine",
+            "url": "https://afrikmag.com/burkina-faso-ibrahim-traore-presente-une-nouvelle-arme-fournie-par-la-chine/"
+          },
+          {
+            "label": "Firstpost — 'Eager to Invest': Trump's US Courts Ibrahim Traore for Burkina Faso's Gold | Firstpost Africa",
+            "url": "https://www.firstpost.com/videos/firstpost-africa/eager-to-invest-trumps-us-courts-ibrahim-traore-for-burkina-fasos-gold-firstpost-africa-vd2403782-shorts.html"
+          }
+        ]
+      },
+      {
+        "text": "KIM ANSWERS THE G20 DINNER WITH MISSILES — Hours after Trump and Xi discussed the peninsula over dinner, Seoul's Joint Chiefs report short-range ballistic missiles fired into the Yellow Sea.",
+        "links": [
+          {
+            "label": "Yonhap News Agency — (LEAD) N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS",
+            "url": "https://en.yna.co.kr/view/AEN20261209009151315"
+          },
+          {
+            "label": "The Korea Times — Trump, Xi discuss Korean Peninsula at G20 dinner",
+            "url": "https://www.koreatimes.co.kr/foreignaffairs/20261216/trump-xi-discuss-korean-peninsula-at-g20-dinner"
+          }
+        ]
+      },
+      {
+        "text": "TRUMP OFFERS CHIPS TO THE FACTORY HE CANNOT MATCH — Chosun reports Trump told Xi he will export more semiconductors to China, while Washington separately blocks a backside-power workaround for AI chips.",
+        "links": [
+          {
+            "label": "조선일보 — Trump Tells Xi He Will Export More Semiconductors to China",
+            "url": "https://www.chosun.com/english/world-en/2026/12/16/KCGHLOVKEBE7NOFFV33HP5HTMM/"
+          },
+          {
+            "label": "Vietnam.vn — China's exports surged by over 30%, bringing its surplus close to a record high.",
+            "url": "https://www.vietnam.vn/en/xuat-khau-trung-quoc-tang-hon-30-thang-du-sat-ky-luc"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "P2 no 'denuclearization' in PRC language (Dec 31): Beijing's readout of the Trump-Xi dinner",
+      "P4 PRC fixed-asset investment (Dec 31): November slump looks like a miss",
+      "P15 France's reciprocal measures against Burkina (Dec 31): still silence",
+      "P31 BRICS payment interoperability (Mar 31): any system-to-system link",
+      "Burkina Chinese SAM claim: ministry confirmation; Guinea-Burkina Siguiri miners dispute"
+    ]
+  },
+  {
     "date": "2026-12-15",
     "items": [
       {
