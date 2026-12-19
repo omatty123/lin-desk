@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-19",
+    "items": [
+      {
+        "text": "WASHINGTON THREATENS THE SAHEL AGAIN, AND OUAGADOUGOU COUNTS GRAIN — Washington threatens sanctions on Burkina, Mali and Niger over their Iran ties.",
+        "links": [
+          {
+            "label": "BBC — Burkina Faso, Mali, Niger: US react to growing collaboration between Iran and Sahel States",
+            "url": "https://www.bbc.com/pidgin/articles/cm4gngqx3p7wo"
+          },
+          {
+            "label": "African Development Bank Group — Burkina Faso: African Development Bank Group approves US$107.2 million to protect farmers from agricultural",
+            "url": "https://www.afdb.org/en/news-and-events/burkina-faso-african-development-bank-group-99547"
+          }
+        ]
+      },
+      {
+        "text": "THE SUITOR CALLS ON PYONGYANG AGAIN — Trump says he may meet Kim Jong Un next year, and lectures Seoul about 'unfair' trade in the same breath.",
+        "links": [
+          {
+            "label": "source — (2nd LD) Trump says he may meet Kim Jong-un next year, calls trade with S. Korea 'unfair'",
+            "url": "https://en.yna.co.kr/view/AEN20261219001352315"
+          },
+          {
+            "label": "Anadolu Ajansı — North Korea denounces UN human rights resolution as 'malicious slander'",
+            "url": "https://aa.com.tr/en/asia-pacific/north-korea-denounces-un-human-rights-resolution-as-malicious-slander/4164477"
+          }
+        ]
+      },
+      {
+        "text": "TRUMP CALLS TAIWAN'S CHIPS 'MADE IN CHINA' AND MEANS IT BETTER THAN HE KNOWS — Trump calls Taiwan-made chips 'made in China'; Taipei objects, and he says Taiwan barely came up at dinner with Xi.",
+        "links": [
+          {
+            "label": "The Straits Times — Taiwan rejects Trump’s remarks on ‘made in China’ AI chips",
+            "url": "https://www.straitstimes.com/asia/east-asia/taiwan-rejects-trumps-remarks-on-made-in-china-ai-chips"
+          },
+          {
+            "label": "BigGo Finance — Ningbo's exports top 1 trillion yuan for first time as four Chinese cities join the trillion-yuan foreign trade club, with C",
+            "url": "https://finance.biggo.com/news/5be2a62c-ed2f-4c03-8802-b3a6f3cf7e86"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "P15 France's reciprocal measures against Burkina (Dec 31): silence; US sanctions threat on AES over Iran is the live pr…",
+      "P2 no 'denuclearization' in PRC language (Dec 31): Beijing wording as Trump courts Kim",
+      "P4 PRC fixed-asset investment (Dec 31): need the FAI print",
+      "P31 BRICS payment interoperability (Mar 31): BRICS chair passes to China; any system-to-system link",
+      "Ghana-Burkina rail and power accords: financing and dates"
+    ]
+  },
+  {
     "date": "2026-12-18",
     "items": [
       {
