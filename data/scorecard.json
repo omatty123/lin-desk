@@ -1,25 +1,29 @@
 {
-  "updated": "2026-12-19",
-  "edition": 169,
+  "updated": "2026-12-20",
+  "edition": 170,
   "board": [
     {
       "name_zh": "多极化",
       "name_en": "Multipolarity",
       "trend": "steady",
-      "verdict": "The week added institutional plumbing: Stanbic IBTC in Nigeria launched CIPS integration for China trade, and BRICS chair India kept the summit agenda running. Both are bilateral corridors and declarations. None is the interoperable fast-payment link Prediction 31 needs.",
-      "watching": "Any announced link between two BRICS fast-payment systems, which is the test for Prediction 31.",
+      "verdict": "India closed its BRICS chairship and handed the gavel to China for 2027 at the Jaipur sherpa meeting. Nigerian importers can now pay Chinese suppliers directly in renminbi. Reuters reports Beijing pushing to turn turmoil into yuan gains. These are corridors and a handover; no link between two BRICS fast-payment systems has been announced.",
+      "watching": "The Chinese chairship agenda for any payments-interoperability workstream (Prediction 31).",
       "sources": [
         {
-          "label": "How we made it in Africa — Stanbic IBTC Bank leads charge in Nigeria-China trade with CIPS integration launch",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OWkFUMmtCaEhOanBWMTl0YlZfd2wtREowbWtzTG5GOWFKdk9iNUt3cnJva29TalFfSWI4aTBMOFg1RTMzbzVUa2hudUZJT1c3a3luWFlHcDQ2dDl5UzR2U1BjVGN5bk5mYW16SFh4RlBhTTZLUm5GSVNQWQ?oc=5"
+          "label": "The Tribune — India concludes 2026 BRICS Chairship, formally hands over gavel to China for 2027 at Jaipur Sherpa meet",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNV1RiM1NKbFE2WFZiUjZhV0hUcTliWk9LQ0pBU0VTazVPeHVxT1dfSnF2RVgxSkpJY2Zobk9fa1pCRlNlaF96Q2k2RkhETkhRRjZ1eldZMkluWTc1SkMzcDExOW1rYXlnX2ZYamRLZmdReEQxSUhGNGJjNGh0c0hKN3JvRTJTTWVPazAxWkY4Z3ZIZW8wWFRqLXZTRjY3VUxXV3Azei1CUzM1eUtLcnlKN2RCbGJLODBiMWVGNUp4cEJicV8wcFFMcDFoeG9LZ0ozekNoYXBVbDhZazdsVmZmb3IzcUp2TTBRdlVNUGZteG5jNEFOUkZ0U2FhWdIB-wFBVV95cUxNV1RiM1NKbFE2WFZiUjZhV0hUcTliWk9LQ0pBU0VTazVPeHVxT1dfSnF2RVgxSkpJY2Zobk9fa1pCRlNlaF96Q2k2RkhETkhRRjZ1eldZMkluWTc1SkMzcDExOW1rYXlnX2ZYamRLZmdReEQxSUhGNGJjNGh0c0hKN3JvRTJTTWVPazAxWkY4Z3ZIZW8wWFRqLXZTRjY3VUxXV3Azei1CUzM1eUtLcnlKN2RCbGJLODBiMWVGNUp4cEJicV8wcFFMcDFoeG9LZ0ozekNoYXBVbDhZazdsVmZmb3IzcUp2TTBRdlVNUGZteG5jNEFOUkZ0U2FhWQ?oc=5"
         },
         {
-          "label": "News On AIR — WHO Director General praises New Delhi Declaration adopted during the BRICS Summit 2026",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMmo2Z1VnVFZCVDB0eERpWjIzbmZsckw2aHRlLXFfZFFfNDhuMFR6S0s4X01OczgybjhWaFRoY3pLVnp3Z3hRczh1cTJFcEJGUE1LUHNOT1pVZURyTXF5VkVsMjQ1SlRqcEczc3RybGdFcXVCSUVBemNyNUVJWGE4SkM2WU9NdXhvRF9GcVc2dkxoeGs4RXlSTkx4Zl94RmZ2ckxqa1c1YWE1WjduUWc?oc=5"
+          "label": "LEADERSHIP Newspapers — Nigerian Importers To Pay Chinese Suppliers Directly In Renminbi, Cut Costs",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY1NOeTNPM0Q2SXBEc3dKX3JzVjJ5dlFyWF9ZQUpGT29rdmRwWDZPdnFObWkzWm5PS0dIZWlqNEZ4Y2haVkVvLXJrN3U5ckpYMlpXNW92MHk0eWhBaHRoWGkzTW9tT0pkbk1SQ1hBXzF0ZTcxVGU3b01SNzBsTVJra3dILV96ZmhQc2pubXB1VVpYWkh4OWlrZ2FqalF5QQ?oc=5"
         },
         {
-          "label": "News On AIR — Global leaders praise BRICS Summit under India’s chairmanship",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdWZlLUVFTUN0blNWVDFjbzRJSTFRNm5QU1JpNHFtd19PaEhqZ0V5WGZSRUh5MUdCZ2tPVldTaEpGMk9BUGozckh3STV2SkRXTlFnVWJhTTJMSWlrUDRhdWItdF9CUnFwVE5BaWRCY0N0NG1NQkRHbHczQVFaSkJBaXNHd3dMRldMUzJrejlFTQ?oc=5"
+          "label": "Sarkaritel.com — India Hosts Final BRICS Sherpa Meeting, Hands Over 2027 Chairship To China",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQanEyN2VubW4wR1U3X1A2Q0JmU3NfeDM1UUFwVTlxQXk1QS0ya0Y3dF95dW90YXN3Zk05cDFzdHVoOFQyczlxQ2NWOHp5UER5Q2YwR1RkN1IyNG05ejBLVW9ILWI1NTNaa0xQZXl1blIxakJ6T3Fkb2ZJNHladTFlczNPTVFDakpfV1E?oc=5"
+        },
+        {
+          "label": "Reuters — Behind China's renewed push to turn geopolitical turmoil into yuan gains",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5"
         }
       ]
     },
@@ -44,28 +48,28 @@
       "name_zh": "朝鲜立场",
       "name_en": "DPRK position",
       "trend": "steady",
-      "verdict": "Pyongyang said its nuclear status 'will remain unchanged forever' and called 'denuclearization' its enemy after the US-ROK NCG meeting. Seoul's intelligence nominee still calls the North both a threat and a dialogue partner, and wants a pragmatic approach. Engagement talk in Seoul, a closed door in Pyongyang. Nothing yet from Beijing on the word, so Prediction 2 stays open.",
-      "watching": "Whether any PRC statement revives 'denuclearization'; North Korean attendance at the Chinese airshow as a sign of defence ties.",
+      "verdict": "Xi told Kim he has China's 'steadfast support' (AFP, Dec 19). Trump says he will meet Kim in 2027 and ties it to pulling troops from Seoul. Kim's plenary is still running, and Yonhap saw no foreign-policy line by day two. Pyongyang is being courted from both sides and has conceded nothing.",
+      "watching": "Whether the plenary readout or any PRC statement brings back 'denuclearization' (Prediction 2, closes Dec 31); any date or venue for a Trump-Kim meeting.",
       "sources": [
         {
-          "label": " — N. Korea says nuclear status 'will remain unchanged forever'",
-          "url": "https://en.yna.co.kr/view/AEN20261210012100315"
+          "label": "Columbus Ledger-Enquirer — North Korean leader Kim makes 'important speech' at plenary meeting, KCNA reports",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLWZuNEU3Y3QyOWMyZVpaWndXTXAyU0J5VHFxZVVPazQtS3NveVZIZDBwYWlia0JtVFJ4MDBrZ1RPZURqdXEzYlQxMF8zeXRlaWFYZ19rWV95TkJNdjRHcEcxYjJtZWN3ck5LTHY5dEx5N2hvMEd4c1N6RGdQSzBkYm5sUQ?oc=5"
         },
         {
-          "label": " — (LEAD) N. Korea denounces S. Korea-U.S. NCG meeting, calls 'denuclearization' its enemy",
-          "url": "https://en.yna.co.kr/view/AEN20261211000651315"
+          "label": " — N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy",
+          "url": "https://en.yna.co.kr/view/AEN20261220000400315"
         },
         {
-          "label": " — Kim Yo Jong blasts US-ROK nuclear talks, reaffirms North Korea’s nuclear status",
-          "url": "https://www.nknews.org/2026/12/kim-yo-jong-blasts-us-rok-nuclear-talks-reaffirms-north-koreas-nuclear-status/"
+          "label": "AFP.com — Xi tells North Korea's Kim he has China's 'steadfast support'",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tWjY5d3Bia0hJODdLa0xPZl8tR1VMbVkwdTAtQ3hMLVlWZ2pmSDdvM0dUWmFIOS1MNFhIT0tpTnpHZ1dXN243LVY1MA?oc=5"
         },
         {
-          "label": " — North Korea is both a threat and dialogue partner for Seoul, intel nominee says",
-          "url": "https://www.nknews.org/2026/12/north-korea-is-both-a-threat-and-dialogue-partner-for-seoul-intel-nominee-says/"
+          "label": "The Washington Post — Trump says he will meet with North Korean leader Kim Jong Un in 2027",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY2x1QWs2Mm12c2tya2ZqcVZmX3VBMzZxWGxBMjlqSnJZT0dWWllyMkZDT1FmcXBMQVFmaW5IVXotdUhXQm1xT1NOenNGSzMzLWN3Q1N5SU10dzFiaUd1QmxuZmxlMUs4bV9vUnJTM3RoSHA0QzVkbk5GS2JOLVRBYzJuT0pDX05HQnJvR2Y2T3JqX3dLN2lhX3AteUdmS0FpaEZaYmdpeXV4dzk2TEE?oc=5"
         },
         {
-          "label": " — North Korean military attachés spotted at China’s biggest airshow",
-          "url": "https://www.nknews.org/2026/12/north-korean-military-attaches-spotted-at-chinas-biggest-airshow/"
+          "label": " — North Korea-China trade ticks up in November after opening of new border bridge",
+          "url": "https://www.nknews.org/2026/12/north-korea-china-trade-ticks-up-in-november-after-opening-of-new-border-bridge/"
         }
       ]
     },
@@ -73,32 +77,32 @@
       "name_zh": "萨赫勒/非盟",
       "name_en": "AES / Sahel",
       "trend": "up",
-      "verdict": "Ouagadougou spent the week receiving visitors. Ghana's Mahama signed ten accords covering rail, the Paga inland port and 200MW more power, and Benin's Wadagni came too. The National Day parade showed home-built vehicles and Chinese-made air defence. Critics point to the gap between sovereignty talk and the security picture; the diplomacy is what moved.",
-      "watching": "Whether the Ghana rail and power accords get financing and dates; any Israeli or French move that touches Prediction 18 or 15.",
+      "verdict": "Washington is threatening the three AES states over their ties with Iran. Pressure like that treats them as a bloc that matters. Traoré answered by showing a new Chinese-supplied weapon, opening a 57 billion CFA cancer centre financed from state funds, and receiving Mahama. Paris did nothing visible this week.",
+      "watching": "Whether the US threat becomes actual sanctions; any French economic measure (Prediction 15); any Israeli presence (Prediction 18).",
       "sources": [
         {
-          "label": "La Nouvelle Tribune — Le Burkina Faso et le Ghana signent 10 accords lors de la visite de Mahama à Ouagadougou",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMU1YMjV1bm1UWFlweDRfVHZVRThWOHc3QUh2NlM5UUNSdGdFLUMyMGZyVTB2UjQySjd6dkx5aHJKMkpMYWpwVDVtSnk3bVhMYVVUV010NmxVbnBQZG1PSnJYbFNvWk9IcUJ2T0VKYTFhTVN5ekx0cXpISTA4a0JYSF9OaFBWLVh2eUFsZjJpSy1Fd01XVVp4WS1ZbTg0WG1ldkpzMW9PR2xGajUyems1NFlIRmRKWXJsMDJzRTNWSGtXY2JZNnJN?oc=5"
+          "label": "Uchumi360 — US Warns AES Countries Over Economic Ties With Iran",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VYWlIVmg0eldUWERDbFM3RUZnbW5BQjVFU01ETjBoR3RhV25KRHRSOW1BSHlTelBlU21sQ0ZGRXBnTzRGZTcxQlpjem80ZVROUG8yeG1fckdsUmxjc2c?oc=5"
         },
         {
-          "label": "Wisevoter — Ghana and Burkina Faso Sign Railway, Inland Port and Power Deals During Mahama Visit",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdHJzSnp5R1dJSXFDMUNNX0ktV09xLWtIclpTeVZwQUtlRS1CQ2YyVmhiRjAtSkYtdmt2bldPWWpZREwtZGlleDBvNEc3X2hsbFNCVDdZMEhMSDZtM01LWXpJeGlNZVdGLXVQV1BrWTBsMlczOXgwNG5rNVkwclpDMGQyX2VjNFVi?oc=5"
+          "label": "BBC — Burkina Faso, Mali, Niger: US react to growing collaboration between Iran and Sahel States",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRVU93UHNGN2lFV3djNUVDdE9ENTFWWV91Vm90TWFSeGVsLTlXOXAxY0JfUnJUZUNMNGdPQnFncjBQLUpMTU8tUmxCczR4dG5MZzN2ZjNjVnpkdVg0LVHSAWNBVV95cUxNRFZUUXJxSkstQW9KLUQ4QTRVT1dHcDI5eDhMUnJNTlRZZUdFTHRlWUZseE0wekpjOXFvdkN2a0xTTXFJNTQ2NW9BZkJtUmhrNGxGb3Yxdzg5ZkExVkZwalZyZ2M?oc=5"
         },
         {
-          "label": "NewsGhana — Ghana and Burkina Faso back rail link, Paga port and 200MW more power",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ2ZfQlA5RnNRNDlBS1BoQzRsZ1JGOXJ2azhEREpuNVV3eXdOY2N4MEU0OWNzTEhsYlVITkcyNjFpajVQakNQNDZraHd6V2hpanBpM281QWMybVFUdV9keUNHWWxpZ1JPOEtNOW1oakZlcy1nVlBLbmk4NW9KVkp6MWJMYkI0RTVHcEdB?oc=5"
+          "label": "AfrikMag — Burkina Faso : Ibrahim Traoré présente une nouvelle arme fournie par la Chine",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUUd6UnI4d0NWOVNnNTJDWkFaVl9vaXA4NDJUTDFySVltQ20wUGpfMnNLTEFPc2p6V19yQzBHcGlYN3VORVd5ZUJWcWpjcXVXaWJBVXBvak1iSHpadE1VemprNXhWR2JfODhrSzFFTkNuSkJZWXF3V1g1WThDZ0Z2cUFISWh0WEdQdklNQnVXdmZBdGpmdXd6cXVaLVg3Zw?oc=5"
         },
         {
-          "label": "Afrik — Bénin-Burkina Faso : Wadagni et Traoré veulent donner un nouvel élan à leur coopération",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTlZVmZkMHRMYV9hb21OR3QzZlBDUjFhem5ycWRRUmh6NzFWTG9KX3FvQnpCSFJMdUN2WEdnZmprdG9SNGotQ2RUaWZja2tsR2lmdl9yVkpqc3VMMEJwZy1ZcWlXYXpMclBCYVl0UkstTFFmbnJlNThOaUlqc29XMWMwTE1pZkEtaGY0eXRrNWtuTnRSQm4tMlRfRU9uMWdWTUZNSjhVMlU1YVk?oc=5"
+          "label": "ActuNiger — Burkina : inauguration d’un nouveau centre de cancérologie de près de 57 milliards construit sur fonds propres",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVjVLTXMyVG9yNDRwSDloNF9HWkRnVFV6MW5IOHpCaGFSMWVXaHVGd29xRTNNTG1HUm1laUlxWFE3SEJVWWxRVDU5VkMwQUxTejJUN2lRUV9Cb1ZlejhYSjhhQ2F2V05YT3VYX0tMZmF5LVhqcmhoNkt2UmdTNnlBWjJCdDZ2RTAtUTNOMF83QnFJRDVTdXUwRW5DTkVva0IwbDVsNDg5SFN6aVpZcXg3S0Q2NWlVQjBVaWpzMzc5czFNM3FONVQ5OHU1YWM2eU45ekM5eHJuYXpneVp4TUxNSmJOa1FlU2c?oc=5"
         },
         {
-          "label": "Business Insider Africa — Russian-backed Burkina Faso showcases Chinese-made defense systems intended to control its skies as Traore threate",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ3c1bU9EWERyZk1xUEFmOW9YcnRlQVFmRjlmd3JJVG9BRERZQ1RLb3k4TGJqNjFraHozNUVRUFVubVllNzFZR2dmZHhUbzR4WXpwSExLaFNQRFM4dS1qN3JZM1RNMVMwNXdCaWRWQ1FPZW5TdXdnOFMwcFQ1YWtTWXQzc2w1ZVBsNFBUbkZDalBReE1xOFJId2kyYUt1dnZzVkhlOXlhNXp5LTRfUDFSbmwwczh6Vjd6RVNCRnlPMzA5Tlh4cUtHQkJudDVWbm90?oc=5"
+          "label": "Firstpost — 'ISOLATE IRAN': Trump's US Threatens Burkina Faso, Mali and Niger With Sanctions | Firstpost Africa",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNb2xBT2hWTzJCQWhmSkZDSjI1c0c0dE9BOXYydi1FWS0yYlF2dktlQVgyQlBzLXIwUEZOUVF6VkZZazM4RGVkOVZtZlkwSlVxWkpCcm1KWjdOSzJNNXloN0RsTEVLa0tVOUh2Y0lBaHotTGhTUlFFWWJvdUhBejBtaHNKWVloOEtQV0FkOERXcE9SdUVrS0Z3NmlwN2NFNzc3TVRLUDl1SHo1eDVQNlFua1g1STdOLTFlT2FxUTI5clpncmNDbmJqeDUwdnFGN0EzU19vVUZkNnFVWjBWbUdFNmhwQmd4Xzlq0gHuAUFVX3lxTFBMcEk1b3pzNFVwUzAyS051TFJNZ0dzN2ZrMjNvcWtEVGxqN2VZT0Zuak03Y2ZVeFVWOUpWSmwzcGxUNkpDRHU2VlgweTNqRkFPakRTVUpGdlNYLS1KSk84RHptV1Z4RUVNWXVuUW5qVFNvZU1EbjhRUW5WQVR3by05bEdLa0syR2FBdmZaZENpTVZyeVRhVHF3Y09FNVdMSFhkLXI1Z2J1UHJnck42Z1ZOLXZmYVljUVFsTnJfNXhhaXpmNzJZRzZNLXFDbE9lUnRkRFZMTXBLcEZmbTlaMVFhX3pUbngwZmYwN0hfRVE?oc=5"
         },
         {
-          "label": "afrik soir — Burkina Faso : Entre discours de souveraineté et réalité sécuritaire, Ibrahim Traoré face à ses contradictions",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ0dqMVNfN0pMZ1UyWjRzUjZnWlhSOUYxbFp0dl9aTmVzY1lBT2RMRXp0Q2ZjTktyS3I5ZlNfdm9lSEtuY2cyU2I5QlE2NmxMWW1mYjZtOE45VHFKVE5ndmJMYzNqdFVvRVJUeFQwTDlNbE5FMXhwQjJxRnRXVU9jV3MtM1hLRlN1WFdJa1lUVXVUNVl5Q0l2RHJmaHZ0SEpsaGpQNVJUb0pWNHkxX1RQaWhXeGZNaDgtN0RLYWFwX01mM0xtNUs1VTh3?oc=5"
+          "label": "Burkina24.com — Burkina Faso : John Dramani Mahama accueilli à Ouagadougou par le capitaine Ibrahim Traoré",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMXNnR05KLWRIQ0hPWmluT3p1cUk4empBOEwwekZEeHA0cDY0dnJkazB4emFiNmF5TklXMFVVTTV0ZThod2J0dlhmb3M4M0s4aThPQVMtaWZMekg1VUd5M1hGZnM5ME9xWGhlUGVMVUFhTFM2MG5TekZpdW5kMG9Jdk5la2NISUVQNS1KQ01ZeTFMRGlnMlRuSWVyb2pPbHFfQ1JQLWRjeC1MeGd2dF93TUQ1YldaT20tdjgwUHFnSQ?oc=5"
         }
       ]
     },
