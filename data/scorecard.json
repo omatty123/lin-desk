@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "edition": 171,
+  "updated": "2026-12-22",
+  "edition": 172,
   "board": [
     {
       "name_zh": "多极化",
@@ -47,29 +47,17 @@
     {
       "name_zh": "朝鲜立场",
       "name_en": "DPRK position",
-      "trend": "steady",
-      "verdict": "Xi told Kim he has China's 'steadfast support' (AFP, Dec 19). Trump says he will meet Kim in 2027 and ties it to pulling troops from Seoul. Kim's plenary is still running, and Yonhap saw no foreign-policy line by day two. Pyongyang is being courted from both sides and has conceded nothing.",
-      "watching": "Whether the plenary readout or any PRC statement brings back 'denuclearization' (Prediction 2, closes Dec 31); any date or venue for a Trump-Kim meeting.",
+      "trend": "up",
+      "verdict": "Kim's plenary closed with a vow to expand the nuclear force. Xi has pledged 'steadfast support', and the South estimates the North's economy grew 3.5% in 2025. Any summit Trump gets in 2027 starts from a nuclear state with a patron and some room to wait.",
+      "watching": "Any PRC statement that brings back 'denuclearization' (Prediction 2, closes Dec 31); terms or dates for a Trump-Kim meeting.",
       "sources": [
         {
-          "label": "Columbus Ledger-Enquirer — North Korean leader Kim makes 'important speech' at plenary meeting, KCNA reports",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLWZuNEU3Y3QyOWMyZVpaWndXTXAyU0J5VHFxZVVPazQtS3NveVZIZDBwYWlia0JtVFJ4MDBrZ1RPZURqdXEzYlQxMF8zeXRlaWFYZ19rWV95TkJNdjRHcEcxYjJtZWN3ck5LTHY5dEx5N2hvMEd4c1N6RGdQSzBkYm5sUQ?oc=5"
+          "label": "upi — Kim Jong Un vows nuclear buildup as North Korea adopts new measures",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/22/Kim-Jong-Un-North-Korea-nuclear-buildup-party-meeting/7321797929614/"
         },
         {
-          "label": " — N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy",
-          "url": "https://en.yna.co.kr/view/AEN20261220000400315"
-        },
-        {
-          "label": "AFP.com — Xi tells North Korea's Kim he has China's 'steadfast support'",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tWjY5d3Bia0hJODdLa0xPZl8tR1VMbVkwdTAtQ3hMLVlWZ2pmSDdvM0dUWmFIOS1MNFhIT0tpTnpHZ1dXN243LVY1MA?oc=5"
-        },
-        {
-          "label": "The Washington Post — Trump says he will meet with North Korean leader Kim Jong Un in 2027",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY2x1QWs2Mm12c2tya2ZqcVZmX3VBMzZxWGxBMjlqSnJZT0dWWllyMkZDT1FmcXBMQVFmaW5IVXotdUhXQm1xT1NOenNGSzMzLWN3Q1N5SU10dzFiaUd1QmxuZmxlMUs4bV9vUnJTM3RoSHA0QzVkbk5GS2JOLVRBYzJuT0pDX05HQnJvR2Y2T3JqX3dLN2lhX3AteUdmS0FpaEZaYmdpeXV4dzk2TEE?oc=5"
-        },
-        {
-          "label": " — North Korea-China trade ticks up in November after opening of new border bridge",
-          "url": "https://www.nknews.org/2026/12/north-korea-china-trade-ticks-up-in-november-after-opening-of-new-border-bridge/"
+          "label": " — N. Korean economy expands 3.5 pct in 2025; exports up 30 pct",
+          "url": "https://en.yna.co.kr/view/AEN20261222002500320"
         }
       ]
     },

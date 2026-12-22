@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-22",
+    "items": [
+      {
+        "text": "THE CONFEDERATION REACHES YEAR THREE, ON SCHEDULE — AES ministers have reviewed Year Two and set priorities for Year Three.",
+        "links": [
+          {
+            "label": "3News — AES ministers set third-year plan for Wednesday's Ouagadougou summit",
+            "url": "https://3news.com/news/world/aes-ministers-ouagadougou-summit-agenda"
+          },
+          {
+            "label": "Afrik — AES : Traoré, Goïta et Tiani face au bilan et aux ambitions de la Confédération",
+            "url": "https://www.afrik.com/aes-traore-goita-et-tiani-face-au-bilan-et-aux-ambitions-de-la-confederation"
+          }
+        ]
+      },
+      {
+        "text": "KIM SETS THE PRICE OF A SUMMIT: KEEP YOUR HANDS OFF THE ARSENAL — Pyongyang's plenary closes with Kim vowing a nuclear buildup.",
+        "links": [
+          {
+            "label": "upi — Kim Jong Un vows nuclear buildup as North Korea adopts new measures",
+            "url": "https://www.upi.com/Top_News/World-News/2026/12/22/Kim-Jong-Un-North-Korea-nuclear-buildup-party-meeting/7321797929614/"
+          },
+          {
+            "label": "source — N. Korean economy expands 3.5 pct in 2025; exports up 30 pct",
+            "url": "https://en.yna.co.kr/view/AEN20261222002500320"
+          }
+        ]
+      },
+      {
+        "text": "WASHINGTON BUILDS WALLS, HONG KONG LAYS PIPE — Hong Kong's monetary authority and Bank Indonesia have launched a rupiah-yuan settlement framework with 36 banks.",
+        "links": [
+          {
+            "label": "The Standard (HK) — HKMA, Bank Indonesia launch rupiah-yuan settlement framework with 36 banks",
+            "url": "https://www.thestandard.com.hk/finance/article/351982/HKMA-Bank-Indonesia-launch-rupiah-yuan-settlement-framework-with-36-banks"
+          },
+          {
+            "label": "Businesskorea — [Closing Market] U.S. AI Chip Curbs on China Sink KOSPI, KOSDAQ Around 2%",
+            "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284434"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "AES summit Dec 23: communiqué, the new chair, any answer to the US Iran threat",
+      "P2 (Dec 31): PRC wording after Kim's plenary vow",
+      "P4 (Dec 31): still need the fixed-asset investment print",
+      "P15 (Dec 31): any French reciprocal measure against Burkina",
+      "P31 (Mar 31): China's BRICS chair agenda; Iran's New Development Bank membership"
+    ]
+  },
+  {
     "date": "2026-12-21",
     "items": [
       {
