@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-23",
+    "items": [
+      {
+        "text": "EUROPE COMES KNOCKING WHILE THE SAHEL HOLDS COURT — The Alliance of Sahel States holds its third summit in Ouagadougou today, under the shadow of an unfinished war with the insurgents.",
+        "links": [
+          {
+            "label": "RFI — L'Alliance des États du Sahel tient son troisième sommet sur fond d'insécurité régionale",
+            "url": "https://www.rfi.fr/fr/afrique/20261223-l-alliance-des-%C3%A9tats-du-sahel-tient-son-troisi%C3%A8me-sommet-sur-fond-d-ins%C3%A9curit%C3%A9-r%C3%A9gionale"
+          },
+          {
+            "label": "Jeune Afrique — Sahel-UE : comment le Belge Maxime Prévot tente de relancer le dialogue avec l’AES",
+            "url": "https://www.jeuneafrique.com/1873690/politique/sahel-ue-comment-le-belge-maxime-prevot-tente-de-relancer-le-dialogue-avec-laes/"
+          }
+        ]
+      },
+      {
+        "text": "PYONGYANG PUTS JAPAN ON NOTICE, WITH REFERENCES — Pyongyang warns that all Japan could become a target as Tokyo revises its security documents.",
+        "links": [
+          {
+            "label": "Euronews — North Korea threatens to target Japan over 'reckless' military buildup, KCNA says",
+            "url": "https://www.euronews.com/2026/12/23/north-korea-threatens-to-target-japan-over-reckless-military-buildup-kcna-says"
+          },
+          {
+            "label": "source — North Korea’s powerful KN-30 missile used in Ukraine as early as 2024: Report",
+            "url": "https://www.nknews.org/2026/12/north-koreas-powerful-kn-30-missile-used-in-ukraine-as-early-as-2024-report/"
+          }
+        ]
+      },
+      {
+        "text": "WASHINGTON HAS A BILL; BEIJING HAS THE GALLIUM — A chip export-control bill now awaits Trump's signature.",
+        "links": [
+          {
+            "label": "조선일보 — U.S. Congress Semiconductor Export Controls Spark Pushback From EU, Japan and China",
+            "url": "https://www.chosun.com/english/industry-en/2026/12/23/M6LMFWYWLBFX7NNWEMFJJKMDKA/"
+          },
+          {
+            "label": "朝日新聞 — China fines two Japanese firms over gallium exports",
+            "url": "https://www.asahi.com/ajw/articles/17157674"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "AES summit: communiqué, new chair, any reply to the US Iran threat and to Prévot's overture",
+      "US chip bill: Trump's signature and the form of Beijing's retaliation",
+      "P2 (Dec 31): PRC wording on the peninsula, including any response to the DPRK's Japan warning",
+      "P4 (Dec 31): still need the fixed-asset investment print",
+      "P15 (Dec 31): any French reciprocal measure against Burkina"
+    ]
+  },
+  {
     "date": "2026-12-22",
     "items": [
       {
