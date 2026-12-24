@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23",
-  "edition": 173,
+  "updated": "2026-12-24",
+  "edition": 174,
   "board": [
     {
       "name_zh": "多极化",
@@ -65,32 +65,12 @@
       "name_zh": "萨赫勒/非盟",
       "name_en": "AES / Sahel",
       "trend": "up",
-      "verdict": "Washington is threatening the three AES states over their ties with Iran. Pressure like that treats them as a bloc that matters. Traoré answered by showing a new Chinese-supplied weapon, opening a 57 billion CFA cancer centre financed from state funds, and receiving Mahama. Paris did nothing visible this week.",
-      "watching": "Whether the US threat becomes actual sanctions; any French economic measure (Prediction 15); any Israeli presence (Prediction 18).",
+      "verdict": "At three years the Alliance has passed its presidency to Niger's Tiani and agreed a framework for ties with ECOWAS. It now deals with the old regional body as a bloc. Washington's threat over Iran ties still hangs over all three.",
+      "watching": "What the ECOWAS framework covers; whether the US threat becomes sanctions; any French economic measure (Prediction 15).",
       "sources": [
         {
-          "label": "Uchumi360 — US Warns AES Countries Over Economic Ties With Iran",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VYWlIVmg0eldUWERDbFM3RUZnbW5BQjVFU01ETjBoR3RhV25KRHRSOW1BSHlTelBlU21sQ0ZGRXBnTzRGZTcxQlpjem80ZVROUG8yeG1fckdsUmxjc2c?oc=5"
-        },
-        {
-          "label": "BBC — Burkina Faso, Mali, Niger: US react to growing collaboration between Iran and Sahel States",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRVU93UHNGN2lFV3djNUVDdE9ENTFWWV91Vm90TWFSeGVsLTlXOXAxY0JfUnJUZUNMNGdPQnFncjBQLUpMTU8tUmxCczR4dG5MZzN2ZjNjVnpkdVg0LVHSAWNBVV95cUxNRFZUUXJxSkstQW9KLUQ4QTRVT1dHcDI5eDhMUnJNTlRZZUdFTHRlWUZseE0wekpjOXFvdkN2a0xTTXFJNTQ2NW9BZkJtUmhrNGxGb3Yxdzg5ZkExVkZwalZyZ2M?oc=5"
-        },
-        {
-          "label": "AfrikMag — Burkina Faso : Ibrahim Traoré présente une nouvelle arme fournie par la Chine",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUUd6UnI4d0NWOVNnNTJDWkFaVl9vaXA4NDJUTDFySVltQ20wUGpfMnNLTEFPc2p6V19yQzBHcGlYN3VORVd5ZUJWcWpjcXVXaWJBVXBvak1iSHpadE1VemprNXhWR2JfODhrSzFFTkNuSkJZWXF3V1g1WThDZ0Z2cUFISWh0WEdQdklNQnVXdmZBdGpmdXd6cXVaLVg3Zw?oc=5"
-        },
-        {
-          "label": "ActuNiger — Burkina : inauguration d’un nouveau centre de cancérologie de près de 57 milliards construit sur fonds propres",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVjVLTXMyVG9yNDRwSDloNF9HWkRnVFV6MW5IOHpCaGFSMWVXaHVGd29xRTNNTG1HUm1laUlxWFE3SEJVWWxRVDU5VkMwQUxTejJUN2lRUV9Cb1ZlejhYSjhhQ2F2V05YT3VYX0tMZmF5LVhqcmhoNkt2UmdTNnlBWjJCdDZ2RTAtUTNOMF83QnFJRDVTdXUwRW5DTkVva0IwbDVsNDg5SFN6aVpZcXg3S0Q2NWlVQjBVaWpzMzc5czFNM3FONVQ5OHU1YWM2eU45ekM5eHJuYXpneVp4TUxNSmJOa1FlU2c?oc=5"
-        },
-        {
-          "label": "Firstpost — 'ISOLATE IRAN': Trump's US Threatens Burkina Faso, Mali and Niger With Sanctions | Firstpost Africa",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNb2xBT2hWTzJCQWhmSkZDSjI1c0c0dE9BOXYydi1FWS0yYlF2dktlQVgyQlBzLXIwUEZOUVF6VkZZazM4RGVkOVZtZlkwSlVxWkpCcm1KWjdOSzJNNXloN0RsTEVLa0tVOUh2Y0lBaHotTGhTUlFFWWJvdUhBejBtaHNKWVloOEtQV0FkOERXcE9SdUVrS0Z3NmlwN2NFNzc3TVRLUDl1SHo1eDVQNlFua1g1STdOLTFlT2FxUTI5clpncmNDbmJqeDUwdnFGN0EzU19vVUZkNnFVWjBWbUdFNmhwQmd4Xzlq0gHuAUFVX3lxTFBMcEk1b3pzNFVwUzAyS051TFJNZ0dzN2ZrMjNvcWtEVGxqN2VZT0Zuak03Y2ZVeFVWOUpWSmwzcGxUNkpDRHU2VlgweTNqRkFPakRTVUpGdlNYLS1KSk84RHptV1Z4RUVNWXVuUW5qVFNvZU1EbjhRUW5WQVR3by05bEdLa0syR2FBdmZaZENpTVZyeVRhVHF3Y09FNVdMSFhkLXI1Z2J1UHJnck42Z1ZOLXZmYVljUVFsTnJfNXhhaXpmNzJZRzZNLXFDbE9lUnRkRFZMTXBLcEZmbTlaMVFhX3pUbngwZmYwN0hfRVE?oc=5"
-        },
-        {
-          "label": "Burkina24.com — Burkina Faso : John Dramani Mahama accueilli à Ouagadougou par le capitaine Ibrahim Traoré",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMXNnR05KLWRIQ0hPWmluT3p1cUk4empBOEwwekZEeHA0cDY0dnJkazB4emFiNmF5TklXMFVVTTV0ZThod2J0dlhmb3M4M0s4aThPQVMtaWZMekg1VUd5M1hGZnM5ME9xWGhlUGVMVUFhTFM2MG5TekZpdW5kMG9Jdk5la2NISUVQNS1KQ01ZeTFMRGlnMlRuSWVyb2pPbHFfQ1JQLWRjeC1MeGd2dF93TUQ1YldaT20tdjgwUHFnSQ?oc=5"
+          "label": "3News — Niger's leader takes over the Sahel alliance as it agrees a framework for ECOWAS ties",
+          "url": "https://3news.com/news/world/sahel-alliance-tiani-chair-ecowas-framework"
         }
       ]
     },

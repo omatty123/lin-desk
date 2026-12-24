@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-24",
+    "items": [
+      {
+        "text": "OUAGADOUGOU PASSES THE CHAIR AND KEEPS THE DOOR AJAR — The Alliance turns three, hands its presidency to Niger, and agrees a framework for dealing with ECOWAS.",
+        "links": [
+          {
+            "label": "3News — Niger's leader takes over the Sahel alliance as it agrees a framework for ECOWAS ties",
+            "url": "https://3news.com/news/world/sahel-alliance-tiani-chair-ecowas-framework"
+          },
+          {
+            "label": "Réseau International — Sommet de l’AES : la France «va vous entraîner dans sa chute», lance Ibrahim Traoré aux dirigeants européens",
+            "url": "https://reseauinternational.net/sommet-de-laes-la-france-va-vous-entrainer-dans-sa-chute-lance-ibrahim-traore-aux-dirigeants-europeens/"
+          }
+        ]
+      },
+      {
+        "text": "THE LANDLORD OF UKRAINE'S SKY TURNS DOWN THE TAP — SpaceX says it slowed Starlink in Ukraine over unauthorized drone use, which it calls extensive.",
+        "links": [
+          {
+            "label": "Reuters — SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+            "url": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/"
+          }
+        ]
+      },
+      {
+        "text": "BEIJING LETS THE RARE EARTHS BE DISCUSSED — China is reported to be weighing a rare earth export ban in answer to American AI chip restrictions, and Korean industry is already bracing.",
+        "links": [
+          {
+            "label": "International Business Times — China Weighs Rare Earth Export Ban in Response to U.S. AI Chip Restrictions",
+            "url": "https://mx.ibtimes.com/china-rare-earth-export-ban-8755"
+          },
+          {
+            "label": "Chosunbiz — Korean industries brace as China considers rare earth export restrictions",
+            "url": "https://biz.chosun.com/en/en-industry/2026/12/24/VNMI5DGTLFHM3EKWVM3QPUH6CQ/"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "Indonesia-Hong Kong rupiah-yuan framework: real volumes; it is not the payment-system link Prediction 31 requires",
+      "Bloomberg claim, relayed by Ukrainian outlets, that DPRK arms shipments to Russia have nearly stopped: unconfirmed, wei…",
+      "Christmas ceasefire: whether it holds, after heavy Russian strikes and a reported assault toward Orikhiv",
+      "P4 (Dec 31): still need the fixed-asset investment print",
+      "P15 (Dec 31): any French reciprocal measure against Burkina"
+    ]
+  },
+  {
     "date": "2026-12-23",
     "items": [
       {
