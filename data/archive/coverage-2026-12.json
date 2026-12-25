@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-25",
+    "items": [
+      {
+        "text": "THE CAPTAIN OPENS THE NIGERIAN DOOR — Traoré received Nigeria's new ambassador and asked for closer ties against terrorism.",
+        "links": [
+          {
+            "label": "LEADERSHIP Newspapers — Terrorism: Traoré Seeks Stronger Nigeria-Burkina Faso Ties As Amb. Endoni Presents Credentials",
+            "url": "https://leadership.ng/terrorism-traore-seeks-stronger-nigeria-burkina-faso-ties-as-amb-endoni-presents-credentials/"
+          },
+          {
+            "label": "Business Insider Africa — Burkina Faso, Mali and Niger advance $900 million joint investment bank as Ibrahim Traoré hands over Sahel leaders",
+            "url": "https://africa.businessinsider.com/local/markets/burkina-faso-mali-and-niger-advance-dollar900-million-joint-investment-bank-as/1s6zljf"
+          }
+        ]
+      },
+      {
+        "text": "WASHINGTON SHARPENS THE PEN; BEIJING CHECKS THE GALLIUM LEDGER — Trump says he will sign the chip-control bill, and Beijing promises decisive countermeasures.",
+        "links": [
+          {
+            "label": "CEO Magazyn — China fines two Japanese-backed firms over 518 million yuan for illegal gallium exports",
+            "url": "https://ceo.com.pl/en/china-gallium-export-fines-54847/"
+          },
+          {
+            "label": "CEO Magazyn — Trump says he will sign China chip export bill raising statutory penalty to $1.2 million",
+            "url": "https://ceo.com.pl/en/trump-china-chip-export-controls-2026/"
+          }
+        ]
+      },
+      {
+        "text": "KURSK PUTS THE ALLIANCE IN STONE — KCNA reports that Russia has unveiled a monument in Kursk to the North Korean troops who fought in the war; Yonhap carries it.",
+        "links": [
+          {
+            "label": "source — Russia unveils monument marking N. Korean troops' participation in war with Ukraine: KCNA",
+            "url": "https://en.yna.co.kr/view/AEN20261225000600315"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "Beijing's concrete countermeasure once Trump signs the chip bill",
+      "Christmas truce: both sides already trade blame, so watch whether anything outlasts the holiday",
+      "Nigeria-Burkina: any security arrangement following the ambassador's credentials",
+      "P2 (Dec 31): any PRC use of 'denuclearization' before the year closes",
+      "P4 (Dec 31): still need the fixed-asset investment print"
+    ]
+  },
+  {
     "date": "2026-12-24",
     "items": [
       {
