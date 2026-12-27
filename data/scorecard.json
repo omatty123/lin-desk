@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26",
-  "edition": 176,
+  "updated": "2026-12-27",
+  "edition": 177,
   "board": [
     {
       "name_zh": "多极化",
@@ -31,16 +31,20 @@
       "name_zh": "美元霸权",
       "name_en": "Dollar hegemony",
       "trend": "down",
-      "verdict": "The BIS 2025 Triennial Survey — dollar on 89.2 percent of FX transactions — remains the adversary's strongest current argument. The structural dedollarization indicators continue: the Hormuz bilateral (50-50 fee split Oman-Iran, US excluded from text) sets a precedent for oil-corridor management outside dollar norms. Brent has moved from $90 to $84 on reopening probability — the market is pricing a partial reopening, not a full one, which is itself a measurement of Iran's leverage. BRICS digital settlement currency pilot running in 2026; no reserve-currency displacement yet, but the architecture accumulates.",
-      "watching": "Whether Iran Hormuz fee criteria formally map onto yuan-settlement partners — the 'friendly nation' tier; FIMA RMB drawdown data when available; Burkina-Israel intelligence channel operational confirmation — Prediction 18 live; BRICS Bridge India summit September — Prediction 3 live.",
+      "verdict": "Settlement is moving at the edges: Nigerian importers can pay Chinese suppliers in renminbi, Indonesia and Hong Kong have launched a rupiah-yuan framework, and a South African bank helps firms bypass the dollar. This is plumbing, not a new reserve currency. The adversary's best answer stands: the dollar was on 89.2% of FX trades in the BIS 2025 survey.",
+      "watching": "Actual volumes through the rupiah-yuan and naira-renminbi channels, not launch announcements.",
       "sources": [
         {
-          "label": "Fortune: Hormuz shipping agreement",
-          "url": "https://fortune.com/2026/08/07/iran-agreement-oman-strait-of-hormuz-shipping/"
+          "label": "LEADERSHIP Newspapers — Nigerian Importers To Pay Chinese Suppliers Directly In Renminbi, Cut Costs",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY1NOeTNPM0Q2SXBEc3dKX3JzVjJ5dlFyWF9ZQUpGT29rdmRwWDZPdnFObWkzWm5PS0dIZWlqNEZ4Y2haVkVvLXJrN3U5ckpYMlpXNW92MHk0eWhBaHRoWGkzTW9tT0pkbk1SQ1hBXzF0ZTcxVGU3b01SNzBsTVJra3dILV96ZmhQc2pubXB1VVpYWkh4OWlrZ2FqalF5QQ?oc=5"
         },
         {
-          "label": "BRICS de-dollarization 2026 prep",
-          "url": "https://www.academicjobs.com/global-news/brics-trade-summit-preparations-de-dollarization-strategies-2026-938"
+          "label": "Daily Investor — The South African bank helping businesses cut out the US dollar",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaTJ0RnhMdzNYZUtaT1VsRGlWanpHQUpESV9aaWhLTVZ0YnZXSXozRzJ1c0FjYjVjVjVhdlplWmJmSW9zYjNZS3BBbEJma1JZdERfS0RRcGZad1FYM0ppam1ua01EcGk4a0VldlNKOUtfdjgySGdUZnc4SURxY1VEbHBIYWk1NnJKa2RXM2ZoZHpRYUJ2OE9EamF6X1IzWUxsMXVKb0d3?oc=5"
+        },
+        {
+          "label": "Indonesia Business Post — Indonesia and Hong Kong launch rupiah-yuan settlement framework to reduce dollar reliance",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQ0RqWXNJWC1nNzNHYlgwVlc0SWNOWFNVeGp6b2xPTTJQbzVtVU5UaFh4OUFfOWR1WjRZVlRDS1ctWFp0MzBHTTBlRDBpcHk3UTgzRE5Fa0dGWlBWMWZicW5QUWpwd3A4TkZjNTNCNjV1cmNOTG82SGg0REdxZnF0Y1dSYzRENG1BaGpRNDVoTnhHZkRCUlFRWVJ0ekcwMmh4OVpjaTRkamdETHkzQ3BBalRsU3c0VnFhcm9JaFZDQWp1WmNMZzlWSUlPTWNnSlVWSjdZOFdLVHlHQTZHOXZiSENB?oc=5"
         }
       ]
     },
@@ -65,29 +69,57 @@
       "name_zh": "萨赫勒/非盟",
       "name_en": "AES / Sahel",
       "trend": "up",
-      "verdict": "At three years the Alliance has passed its presidency to Niger's Tiani and agreed a framework for ties with ECOWAS. It now deals with the old regional body as a bloc. Washington's threat over Iran ties still hangs over all three.",
-      "watching": "What the ECOWAS framework covers; whether the US threat becomes sanctions; any French economic measure (Prediction 15).",
+      "verdict": "The summit did more than change chairs: Tiani takes the presidency, the $900 million joint investment bank advances, and Traoré has warned neighbours against hosting foreign bases. Sovereignty is acquiring institutions. But nineteen were reported killed in an attack in northern Burkina that week, and a bank does not hold a road open.",
+      "watching": "Capital actually paid into the joint bank; Niger's year of dealing with ECOWAS; any French measure (Prediction 15).",
       "sources": [
         {
-          "label": "3News — Niger's leader takes over the Sahel alliance as it agrees a framework for ECOWAS ties",
-          "url": "https://3news.com/news/world/sahel-alliance-tiani-chair-ecowas-framework"
+          "label": "Afrique sur 7 — Abdourahamane Tiani à l’AES : un an pour traiter avec la Cédéao",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43WllmT0hjcVVwb3Z2bkZibW1Jazg2SllCWHpQMlJJSm1LcFNQbHFWeUV0YzdKRDVMNmRrRzFpYnl2SE1adzdQdFhDdWg5R1NJUFhDT2hSNUFrcVJNRWhjTVd0MkJuaG14UTdQYmR1SQ?oc=5"
+        },
+        {
+          "label": "AbidjanTV.net — Burkina: Traoré met en garde les pays voisins qui accueilleraient des bases militaires",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGtUMkM1OThJVktYbUFqTXJ3UTZmQnREZkVtZUV4NThUdHIwODRySFliVGY1M0tHOFlOUUNrYjZzal83UWc0SFBtOTR2NmRYLVpjQW1UTGtpcVBfQy1qUUxfdGo5Z3FVZFF3cll0OHdicmtfd0lrbEh0ZVVYOXI5bDlVZlhKRV9hRC0wWFBNVGVWLVN2X0h2ek1DZ0FTZEpPLWxvMlNtQWhKMkxpZm1mVzd5QndueHVjZmc?oc=5"
+        },
+        {
+          "label": "Africa News Agency — Niger: Abdourahamane Tiani takes over one-year AES presidency",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUN6TTBRLTZ6MDhDd3o1TDVuMDhuWk03X1E4R0hUVHpRUjRTcXlBTGhVcGVnVFZHYU0xSDZaTzFUdnctTUIzMlZpbGczaUdkV1JrYW9CYTVjM21UUkc2TUhuYy1qWEZJMDlWSkJGR1NiejQ4SW9pUUJRMGRwLUQzVXN2MGZydWVETElsRlZFRXJtNGk0dHRv?oc=5"
+        },
+        {
+          "label": "Yeni Safak English — Nineteen killed in attack in northern Burkina Faso",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVndEUTlOREJzemc2YVlWOHhuaTRfcXNhSG1RUy1PeWRTYWhxUmJfQWNlb0lHX2JZRU9iblJNTDJWQ05xbmpaSDY5MS10RzJUU194WlZaRnhQLWJ2cTViaVdGdnlFNGFsQzdudEhuU1o5Qk9EWVEwTm0ySXJVRnhVM1d1bk1NVkt6S3JKV3dWN1N5M28?oc=5"
+        },
+        {
+          "label": "Business Insider Africa — Burkina Faso, Mali and Niger advance $900 million joint investment bank as Ibrahim Traoré hands over Sahel leaders",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQVFCX092MnBuS3ZGWjVVcjZuTXlGckg2cmwxam1BaEdqVFFHVzRkcGxrZUNMc3dvVy1aeHNsMkszVm56TGh3Y2tNSE1YX2N1ZE15cUlSdjdqbW13U1dwMG5NQVNjOUFmNHVaNG9BZ2RjQV9idzJYQ3A0NVY1MFl6XzYxX2EzejhqTFE5LTZHQV9lWmJBVGlEa2VtSVRqTzZxXzNkVUNsT2FneC1xZmo2R1c4QXV6ak5FQ1E4cUpmbEZYLVB1OWhPNkhGcW5WUTVJ?oc=5"
         }
       ]
     },
     {
       "name_zh": "中国经济",
       "name_en": "PRC economy",
-      "trend": "up",
-      "verdict": "September 12: Xi Jinping in New Delhi for first India visit in seven years; Modi bilateral held; Xi commits to pursue proposals — LAC patrols, direct flights, Galwan's settlement holding. Industrial output +5.3% first seven months; tech exports +19%. Bloomberg's slowdown headline is sentiment about property drag, not the productive aggregate.",
-      "watching": "Xi-Modi bilateral outcomes on trade and LAC; September PMI new-orders sub-index",
+      "trend": "steady",
+      "verdict": "Industrial profit growth slowed to a three-month low in November on weak demand, and carmakers' profits are reported down 28.5% despite exports. High-tech foreign inflows rose 26.5% while the total fell 4.6%. Planned 2027 capacity controls in solar and batteries show a state reaching for the valve. Household demand remains the unfinished work.",
+      "watching": "Fixed-asset investment figures (Prediction 4); the terms of the 2027 solar and battery capacity controls.",
       "sources": [
         {
-          "label": "Yahoo News — Xi pursues proposals on bilateral ties with Modi",
-          "url": "https://news.yahoo.com/chinas-xi-says-pursue-proposals-063038523.html"
+          "label": "UA.NEWS — Chinese automakers’ profits fall 28.5% despite exports — Der Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHRIa3Zsb0dBbm5wTkFLRXo2UWtDb1FPa3ZENHJxbFN3NnpreVpJc1dpOS02bVhId09WajRIcm1DTHBRV3ZZUEVOSVlLc0owU3FCaGVyU21aQlJFdS1oZjAzbTdCYW8xOVJ0QjA3QS14VDR5VEs5RUdRUW1sOEhlY25leXZsSml6YWc3R1JqNVBHUlhOaE4zQ3BkS0NSUXJvLXBRRHl3?oc=5"
         },
         {
-          "label": "China Gov — Industrial output up 5.3 pct first seven months 2026",
-          "url": "https://english.www.gov.cn/archive/statistics/202608/17/content_WS6a82b926c6d00ca5f9a0ca35.html"
+          "label": "The Economic Times — China plans controls for solar, battery output capacity in 2027",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQU3BFU1V6dWFuQU5OdmJod2VtLTZXeDFjajl6VThoTHctczVDRXNzNndaOGhJUVNZVWNvbHd0ZXNWbzRVbk1VX0pORTZGSXlVZUdDcDdqRGRPM3BHckE5bnRaUkF0NmhpUnQ3aHdHMUptM1ZZS2JFaFJGelN1cUg2a1p4TVo2OUdzcmdTTE45SkRNWk1hd1lId0UyWUctRHI2MkR2WGJJQTMwWk9aajVtaWZ6TUZfZkJVMW96MFJWRS1OdVJSNXpuQ1E1NTg1MC1xRE0tNldweTUtOVNial9vT2t0VdIB6AFBVV95cUxNR0ZIOFFjT3REM0FGM1pNVVRDTFY3SUhlLVIwVGViUmNUWV9GZVZwTGFQUVY4akFUczJ0TC1SQTlUcmhwajVRNlh4Z3NYOUMwcVhVT1EyRGZUUzZTdVRxaUpMYjBCVWV5QVduQXdPMjBCVDFGMkF1SjdIVWJoQ3k0UHJBcnB6amNxa1FhdklrSHpDSlV2aXV6UzJneGZvSzJnZDBxcXpTSTJla2pFTzRwTXhsTlQ3TFQwaFQzbi1SUUFMN3hoOGdudTN6Y1MzWnYzdHE2amllYkI3QkZBV3lyQW92bDFjWjB0?oc=5"
+        },
+        {
+          "label": "The Business Times — China’s industrial profit growth slows to 3-month low in November as demand stays weak",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdk5hVEYxVzk0SU1aazZSbXdyUWpNM3VXWXdSeG8xZ29pZlBfMHI2TDZQSFZ5cndJZmVFN2N5eGJpSGVOaTllYVVxQU45aldlQXRoTlpOdVBFbUZCWUo3UlpWYVQ1ZVRoczYzZ3VYTGlaUF9lcm1wUlRabTN2WEtXOEo1VFV1dmJoVW5XVUowLWFtNksxZm8zQ1FWd2FkTUk3dEhGbkRMR01BdWRHU25pN0NnNnVLQkdEVW1iZ0JFSXo?oc=5"
+        },
+        {
+          "label": "CEO Magazyn — Foreign investment in China falls 4.6% but high-tech inflows rise 26.5%; US investment up 19.3%",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FSU52UDRJVW11eGR3b21EX2ZOM3g5ZFh2VmNZM3VLMlpIaVR4OGRJaTVzR1Y3Y0lYbVpISjhVdHA3cTFRT09XVUtHNFhLczlOWFRxV0R4TzZRcHVIX1VNNXhRemFyakZrYm01bU94SUJQZ3c?oc=5"
+        },
+        {
+          "label": "Le Monde.fr — China's export-driven economy struggles to boost household consumption",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVWhFZ2dnS0dFWDRBMDFJdlFFeEVQbmhYeHZRV01xZ1QzMUlaa1NpZnNUMlh2YkhudGhwYlNLNjFnS3duaFRhckpKRWRvMXpsYXQzaHZiRThiMjlHcDMxTGh1X3VFZUFZQkNOTld2TTZjWDEwbGVYdXRyNzd2bE9QMWVRdjR4bHBNejFrUjRaTS0wNi16RnVmdC1iQmI5QUxoaDVIT0ZsYzYxeVNKS25lT2NVSnNETXF1VmY1ZWpQTmdwNFJrT3RPb0lua3ZfZk9wUEwtTGd3?oc=5"
         }
       ]
     },
