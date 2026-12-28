@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-28",
+    "items": [
+      {
+        "text": "ONE POST, AND THE CHIP BILL WAITS — Trump has called Taiwan part of China and refuses to sign the chip export controls bill.",
+        "links": [
+          {
+            "label": "Türkiye Today — Trump calls Taiwan part of China, refuses to sign chip export controls bill",
+            "url": "https://www.turkiyetoday.com/world/trump-calls-taiwan-part-of-china-refuses-to-sign-chip-export-controls-bill-3235380"
+          },
+          {
+            "label": "International Business Times UK — 'Taiwan Is Taiwan': Taipei Pushes Back After Trump Links Island to China in AI Chip Bill Dispute",
+            "url": "https://www.ibtimes.co.uk/taiwan-rejects-trump-china-description-ai-chip-dispute-1841256"
+          }
+        ]
+      },
+      {
+        "text": "TEHRAN BRINGS A BRIEFCASE TO THE SAHEL — Iran's PressTV reports a partnership with the Sahel Alliance covering security, mining, energy and trade.",
+        "links": [
+          {
+            "label": "PressTV — Iran and Sahel Alliance forge strategic partnership to deepen security, mining, energy and trade ties",
+            "url": "https://www.presstv.co.uk/Detail/2026/12/23/783869/iran-and-the-alliance-of-sahel-states-building-a-new-partnership-in-west-africa"
+          },
+          {
+            "label": "AfrikMag — Burkina Faso : le capitaine Ibrahim Traoré lie l’insécurité à l’héritage colonial",
+            "url": "https://afrikmag.com/burkina-faso-le-capitaine-ibrahim-traore-lie-linsecurite-a-lheritage-colonial/"
+          }
+        ]
+      },
+      {
+        "text": "PYONGYANG CUTS THE RIBBON, SKIPS THE WARD — Kim Jong Un has opened another rural shopping mall and factory complex, while state media stay silent on hospital construction at the 20×10 sites.",
+        "links": [
+          {
+            "label": "source — North Korea silent on new hospitals as Kim tours more rural development projects",
+            "url": "https://www.nknews.org/2026/12/north-korea-silent-on-new-hospitals-as-kim-tours-more-rural-development-projects/"
+          },
+          {
+            "label": "upi — North Korea expected to convene parliament this week, Seoul says",
+            "url": "https://www.upi.com/Top_News/World-News/2026/12/28/North-Korea-parliament-Supreme-Peoples-Assembly-constitution-Kim-Jong-Un/9611798446523/"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "Chip bill: whether it becomes law without Trump's signature, and what Beijing says about his Taiwan post",
+      "Iran-AES: any signed instrument or mining terms beyond PressTV's account",
+      "DPRK Supreme People's Assembly this week: health, budget and nuclear language",
+      "P2 and P4 close Dec 31: PRC 'denuclearization' usage and the fixed-asset investment print",
+      "Philippines asking Russia to withdraw its recruits: whether foreign manpower channels narrow (P40)"
+    ]
+  },
+  {
     "date": "2026-12-27",
     "items": [
       {
