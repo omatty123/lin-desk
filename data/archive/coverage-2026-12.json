@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-29",
+    "items": [
+      {
+        "text": "BOMBS ON CUBA, NOTES TAKEN IN PYONGYANG — Washington has struck Cuba from the air, though our file is thin on detail.",
+        "links": [
+          {
+            "label": "source — Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
+            "url": "https://en.yna.co.kr/view/AEN20261229007800315"
+          },
+          {
+            "label": "source — (LEAD) N. Korea touts regional development campaign as year-end parliamentary session nears",
+            "url": "https://en.yna.co.kr/view/AEN20261229001351315"
+          }
+        ]
+      },
+      {
+        "text": "DONSIN SAVES SOME DAYLIGHT FOR LATER — Burkina Faso has opened a 27-megawatt solar plant with storage at Donsin.",
+        "links": [
+          {
+            "label": "DNE Africa — Burkina Faso opens 27MW Donsin solar plant with storage",
+            "url": "https://africa.dailynewsegypt.com/burkina-faso-donsin-solar-plant/"
+          }
+        ]
+      },
+      {
+        "text": "TAIPEI DISCOVERS WHAT A PATRON'S SENTENCE WEIGHS — Trump calls Taiwan part of China; Lai Ching-te answers from Taipei that \"Taiwan is Taiwan.\" He could hardly say less.",
+        "links": [
+          {
+            "label": "Taiwan News — Hsiao says 'Taiwan is Taiwan' after Trump claims it is part of China",
+            "url": "https://www.taiwannews.com.tw/news/6494179"
+          },
+          {
+            "label": "联合早报 — ‘Taiwan is Taiwan’, Lai Ching-te says after Trump calls it part of China",
+            "url": "https://www.zaobao.com.sg/en/news/china/taiwan-taiwan-lai-ching-te-says-after-trump-calls-it-part-china"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "US strikes on Cuba: scale, stated aim, and the Chinese and Russian responses",
+      "DPRK Supreme People's Assembly: budget, health and nuclear language",
+      "P2 and P4 close Dec 31: PRC 'denuclearization' usage and the fixed-asset investment print",
+      "Chinese weapon shown by Traoré: confirm type and terms beyond AfrikMag",
+      "Trump's Taiwan remark: Beijing's answer, and any US walk-back or change in arms deliveries"
+    ]
+  },
+  {
     "date": "2026-12-28",
     "items": [
       {
