@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-31",
+    "items": [
+      {
+        "text": "OUAGADOUGOU OPENS A DOOR TO ABUJA, NOT TO GARRISONS — Nigeria's new ambassador has presented credentials, and Traoré wants closer ties against terrorism.",
+        "links": [
+          {
+            "label": "LEADERSHIP Newspapers — Terrorism: Traoré Seeks Stronger Nigeria-Burkina Faso Ties As Amb. Endoni Presents Credentials",
+            "url": "https://leadership.ng/terrorism-traore-seeks-stronger-nigeria-burkina-faso-ties-as-amb-endoni-presents-credentials/"
+          },
+          {
+            "label": "Financial Afrik — Burkina Faso: Artisanal Gold Valued at 1,877 Billion FCFA",
+            "url": "https://www.financialafrik.com/en/2026/12/30/burkina-faso-artisanal-gold-valued-at-1877-billion-fcfa/"
+          }
+        ]
+      },
+      {
+        "text": "THE FACTORY SAGS; THE VERDICT WAITS — China's factory slump persisted through December as demand sagged, while the yuan heads for its strongest annual gain since 2020.",
+        "links": [
+          {
+            "label": "Business Recorder — China's factory slump persists in December as demand sags",
+            "url": "https://www.brecorder.com/news/40456154/chinas-factory-slump-persists-in-december-as-demand-sags"
+          },
+          {
+            "label": "Economies.com — Yuan heads for strongest annual gains since 2020 as Chinese stocks recover",
+            "url": "https://www.economies.com/markets/asia-pacific-news/yuan-heads-for-strongest-annual-gains-since-2020-as-chinese-stocks-recover-51432"
+          }
+        ]
+      },
+      {
+        "text": "FORTY-EIGHT HOURS OF QUIET, ON MOSCOW'S CLOCK — Russia has announced a 48-hour New Year ceasefire, after both sides traded deadly strikes.",
+        "links": [
+          {
+            "label": "Aktualita.co — Russia Announces 48-Hour New Year Ceasefire Across Ukraine’s Front Line",
+            "url": "https://aktualita.co/en/world/russia-ukraine-new-year-ceasefire"
+          },
+          {
+            "label": "Ukrinform — War update: 99 combat engagements reported on front line, 13 Russian attacks repelled on Kostiantynivka axis",
+            "url": "https://www.ukrinform.net/rubric-ato/4200486-war-update-99-combat-engagements-reported-on-front-line-13-russian-attacks-repelled-on-kostiantynivka-axis.html"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "P2 closes tonight: any late PRC use of 'denuclearization', including around the New Year messages",
+      "P4 closes tonight: grade only on the full-year fixed-asset investment print",
+      "P15 and P18 close tonight: any French measure against Burkina, or any change in the Israel intelligence tie",
+      "Xi's New Year address: the Taiwan passage, after Trump's break in tone",
+      "New Year ceasefire: whether it holds, and whether the reported prisoner swap goes through"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "items": [
       {
