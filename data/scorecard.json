@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31",
-  "edition": 181,
+  "updated": "2027-01-01",
+  "edition": 182,
   "board": [
     {
       "name_zh": "多极化",
@@ -52,16 +52,16 @@
       "name_zh": "朝鲜立场",
       "name_en": "DPRK position",
       "trend": "up",
-      "verdict": "Kim's plenary closed with a vow to expand the nuclear force. Xi has pledged 'steadfast support', and the South estimates the North's economy grew 3.5% in 2025. Any summit Trump gets in 2027 starts from a nuclear state with a patron and some room to wait.",
-      "watching": "Any PRC statement that brings back 'denuclearization' (Prediction 2, closes Dec 31); terms or dates for a Trump-Kim meeting.",
+      "verdict": "Kim opens 2027 pledging 'unshakable' support to Russia and claiming a 'pivotal breakthrough' in anti-missile defence. The interception claim is unverified, but the direction is plain: a nuclear state now advertising a defensive layer, with a great-power partner at its side.",
+      "watching": "Outside assessment of the anti-missile test; the April anniversaries and a likely parade; terms or dates for any Trump-Kim meeting.",
       "sources": [
         {
-          "label": "upi — Kim Jong Un vows nuclear buildup as North Korea adopts new measures",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/22/Kim-Jong-Un-North-Korea-nuclear-buildup-party-meeting/7321797929614/"
+          "label": " — (LEAD) N. Korean leader touts 'pivotal breakthrough' in anti-missile defense",
+          "url": "https://en.yna.co.kr/view/AEN20270101001751315"
         },
         {
-          "label": " — N. Korean economy expands 3.5 pct in 2025; exports up 30 pct",
-          "url": "https://en.yna.co.kr/view/AEN20261222002500320"
+          "label": "The Independent — North Korea’s Kim Jong Un vows ‘unshakable’ support for Putin in New Year’s message",
+          "url": "https://www.independent.co.uk/asia/east-asia/kim-jong-un-putin-north-korea-russia-ties-b3110970.html"
         }
       ]
     },
