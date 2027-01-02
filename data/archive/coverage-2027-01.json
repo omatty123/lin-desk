@@ -1,5 +1,52 @@
 [
   {
+    "date": "2027-01-02",
+    "items": [
+      {
+        "text": "TRAORÉ ASKS THE RED EARTH FOR A YEAR'S WORK — Traoré's New Year message promises roads, multi-storey housing, drinking water for all and a fully Burkinabè industry, with local red earth displacing imported building material.",
+        "links": [
+          {
+            "label": "Maliweb — Vœux 2027 : Ibrahim Traoré promet des routes, des logements en hauteur, l'eau potable pour tous et une industrie 100 % burkinabè",
+            "url": "https://www.maliweb.net/politique/voeux-2027-ibrahim-traore-promet-des-routes-des-logements-en-hauteur-3123447.html"
+          },
+          {
+            "label": "La Nouvelle Tribune — Burkina: Ibrahim Traoré veut révolutionner la construction avec la « terre rouge » et réduire les importations",
+            "url": "https://lanouvelletribune.info/2027/01/burkina-ibrahim-traore-veut-revolutionner-la-construction-avec-la-terre-rouge-et-reduire-les-importations/"
+          }
+        ]
+      },
+      {
+        "text": "WASHINGTON'S CHIP WALL GOES UP UNSIGNED — Zaobao reports that the bill tightening chip exports to China became law with neither Trump's signature nor his veto.",
+        "links": [
+          {
+            "label": "联合早报 — US bill on China chip exports becomes law without Trump’s signature or veto",
+            "url": "https://www.zaobao.com.sg/en/news/china/us-bill-tightening-chip-export-controls-china-becomes-law-trump-neither-signs-nor-vetoes-it"
+          }
+        ]
+      },
+      {
+        "text": "PYONGYANG EDITS THE PAST TO MATCH THE MAP — Asiae reports that a Kim Jong Un documentary has lost its national reunification material and the Gangneung infiltration episode.",
+        "links": [
+          {
+            "label": "아시아경제 — North Korea Removes 'Gangneung Infiltration Incident' and 'National Reunification' Content from Kim Jong Un Documentary",
+            "url": "https://www.asiae.co.kr/en/article/2027010214464868904"
+          },
+          {
+            "label": "조선일보 — Kim Jong-un Visits Kumsusan Palace With Daughter Ju Ae",
+            "url": "https://www.chosun.com/english/north-korea-en/2027/01/02/WB2C6Z3ZFNCZFMRVS3MKIZUDEU/"
+          }
+        ]
+      }
+    ],
+    "watching": [
+      "Year-end evidence for Predictions 2, 4, 15 and 18 before any grading",
+      "US chip law: confirm the enacted text, given the conflicting January 8 account, and watch Beijing's reply",
+      "Ukraine: year-end accounts of a nearly static 2026 front, to be tested against manpower and production data",
+      "Burkina: costing for the New Year programme and the CFA30 billion AI roadmap",
+      "DPRK: Ju Ae's billing in state media through the April anniversaries"
+    ]
+  },
+  {
     "date": "2027-01-01",
     "items": [
       {
